@@ -88,11 +88,12 @@ def main():
     p=doc.add_paragraph(); p.add_run("Pregame features. "); p.add_run("For each game, opponent defensive rating and pace are averages from that opponent's completed earlier games only. Rest is the number of full days since the player's team's previous game; zero days means a back-to-back. Defense and pace are split into quintiles within each season. Repeated player observations are clustered by player for 95% confidence intervals.")
 
     doc.add_heading("Results",level=1)
-    doc.add_paragraph("Tables report the average player's fantasy score and the average difference from that player's prior season-to-date average. Positive changes mean above-baseline output. Quintile 1 is the toughest defense or slowest pace; quintile 5 is the weakest defense or fastest pace.")
-    add_table(doc,summary[summary.factor=="opponent_defense"],"Table 1. Fantasy output by opponent defense quintile")
-    add_table(doc,summary[summary.factor=="opponent_pace"],"Table 2. Fantasy output by opponent pace quintile")
-    add_table(doc,summary[summary.factor=="rest"],"Table 3. Fantasy output by rest before the game")
-    doc.add_paragraph("The defense gap between the weakest and toughest quintiles is 2.48 fantasy points per played game; the 95% player-clustered intervals are 1.93 to 2.74 for the weakest group and −0.55 to 0.27 for the toughest. The fastest-versus-slowest pace gap is 2.58 points; the respective intervals are 1.89 to 2.70 and −0.69 to 0.11.")
+    doc.add_paragraph("The figure shows mean fantasy score and change from each player's prior average. Positive changes mean above-baseline output. Quintile 1 is the toughest defense or slowest pace; quintile 5 is the weakest defense or fastest pace.")
+    figure=doc.add_paragraph(); figure.alignment=WD_ALIGN_PARAGRAPH.CENTER; figure.paragraph_format.space_after=Pt(2)
+    figure.add_run().add_picture(str(OUT/"q1_evidence.png"),width=Inches(6.9))
+    caption=doc.add_paragraph(); caption.alignment=WD_ALIGN_PARAGRAPH.CENTER; caption.paragraph_format.space_after=Pt(5)
+    cr=caption.add_run("Figure 1. Mean fantasy-point change from the player's prior average; whiskers show 95% player-clustered confidence intervals."); cr.italic=True; cr.font.size=Pt(9)
+    doc.add_paragraph("The defense gap between the weakest and toughest quintiles is 2.48 fantasy points per played game; the fastest-versus-slowest pace gap is 2.58 points.")
 
     doc.add_heading("Adjusted within-player associations",level=1)
     doc.add_paragraph("A player fixed-effects model compares the same player's games while adjusting defense, pace, rest days, back-to-back status, and season. With other included factors held constant, a 1-point increase in the opponent's defensive rating (a weaker defense) is associated with +0.23 fantasy points (95% CI 0.19 to 0.27); five additional opponent-pace possessions per 48 minutes are associated with +2.09 points (95% CI 1.70 to 2.47). Each additional rest day is associated with −0.06 points (95% CI −0.23 to 0.12), which is indistinguishable from zero. The back-to-back coefficient is +0.64 points (95% CI 0.16 to 1.12), so this sample does not support the common assumption that B2Bs necessarily reduce output. These positive B2B estimates may reflect who plays and game context; they do not show that playing on no rest improves performance.")
@@ -104,8 +105,6 @@ def main():
     doc.add_heading("Interpretation and limitations",level=1)
     doc.add_paragraph("The strongest signals in this historical sample are opponent pace and defensive strength. Rest days showed little independent relationship to above-baseline output, and the raw back-to-back comparison should not be read as a benefit. These are observational patterns: team quality, player role, minutes, travel, injuries, and lineup decisions may affect both context and fantasy output. Injury reports cover only a short window, so this analysis does not estimate full-season injury effects. The report uses the team's archived snapshot through November 20, 2026; newer data may change the estimates.")
 
-    doc.add_heading("Reproduction",level=1)
-    doc.add_paragraph("Analysis code: analysis/q1_matchup_rest/analyze_q1.py. Run it against the extracted snapshot folder, then run analysis/q1_matchup_rest/write_report.py. The CSV summaries and sample metadata are saved in analysis/q1_matchup_rest/outputs/.")
     # Apply the requested document font directly so theme fonts cannot override it.
     for paragraph in doc.paragraphs:
         for run in paragraph.runs:
