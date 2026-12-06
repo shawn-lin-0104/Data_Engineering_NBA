@@ -79,3 +79,9 @@ The completed database is available in Releases. After restoring
 the backup, run `integration/10_demo_queries.sql` to verify it.
 Rerunning the import and integration scripts is unnecessary
 for inspecting the restored database.
+
+## Serving features
+
+See [`serving/`](serving/) for feature definitions and setup.
+After restoring the base database backup, follow
+[`serving/README.md`](serving/README.md) to create the feature layer.
