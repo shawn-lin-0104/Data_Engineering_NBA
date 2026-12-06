@@ -1,0 +1,235 @@
+{
+  "date_start": "2026-11-16",
+  "date_end": "2026-11-22",
+  "timezone": "America/New_York",
+  "total_games": 51,
+  "games_with_selected_reports": 51,
+  "games_with_matched_injury_reports": 51,
+  "unique_selected_pdfs": 28,
+  "unique_pdfs_downloaded": 29,
+  "parser_validation_pdfs": 1,
+  "pdf_size_bytes": 3051687,
+  "raw_record_count": 3894,
+  "cleaned_record_count": 547,
+  "cleaned_player_record_count": 547,
+  "duplicates_removed": 0,
+  "rows_excluded_not_selected": 3316,
+  "continuation_rows_merged": 31,
+  "incomplete_team_submissions": 0,
+  "missing_required_fields": {
+    "game_date": 0,
+    "game_time": 0,
+    "matchup": 0,
+    "team": 0,
+    "report_timestamp": 0,
+    "source_url": 0,
+    "schedule_game_id": 0,
+    "tipoff_et": 0,
+    "player_name": 0,
+    "current_status": 0
+  },
+  "invalid_injury_statuses": 0,
+  "unmatched_player_ids": 16,
+  "unmatched_game_ids": 547,
+  "games_without_nba_game_id": 51,
+  "post_tipoff_timestamp_violations": 0,
+  "game_coverage_percentage": 100.0,
+  "dash_reasons_no_error": 41,
+  "unavailable_report_requests": 0,
+  "example_parser_test": {
+    "passed": true,
+    "player": "Shaedon Sharpe",
+    "expected_reason": "Injury/Illness - Right Meniscus Surgery",
+    "actual_reason": "Injury/Illness - Right Meniscus Surgery",
+    "raw_rows": 126,
+    "clean_rows": 125,
+    "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-23_06_30PM.pdf"
+  },
+  "database_status": "not_loaded_no_credentials",
+  "errors": [
+    {
+      "stage": "nba_schedule",
+      "error": "403 Client Error: Forbidden for url: https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json",
+      "fallback": "ESPN"
+    }
+  ],
+  "generated_at": "2026-11-24T01:14:36.503825+00:00",
+  "dataset_size_bytes": 5941469,
+  "total_dataset_size_mb": 5.941469,
+  "pdf_size_mb": 3.051687,
+  "dataset_size_definition": "Decimal MB (1,000,000 bytes); files enumerated in dataset_files; excludes code, metrics, logs, venv.",
+  "dataset_files": [
+    {
+      "path": "data/processed/game_schedule.csv",
+      "bytes": 8242
+    },
+    {
+      "path": "data/processed/incomplete_team_submissions.csv",
+      "bytes": 208
+    },
+    {
+      "path": "data/processed/injury_reports_clean.csv",
+      "bytes": 185922
+    },
+    {
+      "path": "data/processed/injury_reports_raw.csv",
+      "bytes": 967474
+    },
+    {
+      "path": "data/processed/player_reference.csv",
+      "bytes": 108470
+    },
+    {
+      "path": "data/processed/report_manifest.csv",
+      "bytes": 21199
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-16_06_45PM.pdf",
+      "bytes": 98657
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-16_07_15PM.pdf",
+      "bytes": 98606
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-16_07_45PM.pdf",
+      "bytes": 98708
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-16_08_45PM.pdf",
+      "bytes": 101914
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-17_07_15PM.pdf",
+      "bytes": 108351
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-17_07_45PM.pdf",
+      "bytes": 108448
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-17_10_15PM.pdf",
+      "bytes": 108653
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-17_10_45PM.pdf",
+      "bytes": 108755
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-18_06_45PM.pdf",
+      "bytes": 108591
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-18_07_15PM.pdf",
+      "bytes": 108758
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-18_07_45PM.pdf",
+      "bytes": 108859
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-18_09_15PM.pdf",
+      "bytes": 108996
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-18_09_45PM.pdf",
+      "bytes": 109099
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-19_07_45PM.pdf",
+      "bytes": 103230
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-20_06_45PM.pdf",
+      "bytes": 106318
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-20_07_15PM.pdf",
+      "bytes": 106286
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-20_07_45PM.pdf",
+      "bytes": 106388
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-20_09_15PM.pdf",
+      "bytes": 107723
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-20_09_45PM.pdf",
+      "bytes": 107834
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-21_07_15PM.pdf",
+      "bytes": 104585
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-21_07_45PM.pdf",
+      "bytes": 104874
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-21_09_45PM.pdf",
+      "bytes": 104975
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-21_12_45PM.pdf",
+      "bytes": 92185
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-22_03_15PM.pdf",
+      "bytes": 96611
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-22_05_45PM.pdf",
+      "bytes": 106137
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-22_06_45PM.pdf",
+      "bytes": 108077
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-22_07_45PM.pdf",
+      "bytes": 108311
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-22_08_15PM.pdf",
+      "bytes": 109229
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-23_06_30PM.pdf",
+      "bytes": 102529
+    },
+    {
+      "path": "data/raw/player_reference.py",
+      "bytes": 374253
+    },
+    {
+      "path": "data/raw/schedules/2026-11-16.json",
+      "bytes": 191074
+    },
+    {
+      "path": "data/raw/schedules/2026-11-17.json",
+      "bytes": 121680
+    },
+    {
+      "path": "data/raw/schedules/2026-11-18.json",
+      "bytes": 284944
+    },
+    {
+      "path": "data/raw/schedules/2026-11-19.json",
+      "bytes": 98436
+    },
+    {
+      "path": "data/raw/schedules/2026-11-20.json",
+      "bytes": 215133
+    },
+    {
+      "path": "data/raw/schedules/2026-11-21.json",
+      "bytes": 145553
+    },
+    {
+      "path": "data/raw/schedules/2026-11-22.json",
+      "bytes": 167194
+    }
+  ]
+}
