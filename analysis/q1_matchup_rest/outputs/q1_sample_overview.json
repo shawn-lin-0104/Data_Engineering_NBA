@@ -1,0 +1,19 @@
+{
+  "start_date": "2025-10-01",
+  "through_date": "2026-11-20",
+  "seasons": [
+    "2025-26",
+    "2026-27"
+  ],
+  "player_game_rows": 38857,
+  "played_player_games": 31824,
+  "dnp_player_games": 7033,
+  "analysis_player_games_played_with_5_prior_games": 26761,
+  "analysis_players": 589,
+  "games": 1465,
+  "formula": "ESPN fantasy points = PTS + 3PM + 2*FGM - FGA + FTM - FTA + REB + 2*AST + 4*STL + 4*BLK - 2*TOV",
+  "baseline": "Player's prior played-game fantasy average (at least five previous games); current game excluded.",
+  "feature_timing": "Opponent defense, pace, and rest use completed games before the player's current game.",
+  "sample": "Regular-season player-games with positive minutes for primary comparisons; DNPs are 0 in a separate availability check.",
+  "data_release": "kaggle-snapshot-2026-11-23"
+}
