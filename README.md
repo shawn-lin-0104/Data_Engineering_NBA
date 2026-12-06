@@ -2,6 +2,20 @@
 
 Team project: data engineering pipeline for NBA fantasy basketball analysis.
 
+## Kaggle box scores (steps 01–04)
+
+The Kaggle box score pipeline lives in [`kaggle/`](kaggle/). It loads the seven Kaggle CSVs into PostgreSQL schema `raw` (all TEXT, row counts verified), runs data quality checks, and builds the typed, deduplicated `clean` tables (games, player_games, team_games, schedule, players) with the quality log `clean.dq_log`. Scope: 2025-26 and 2026-27 regular season, play-in and playoffs.
+
+```bash
+pip install -r kaggle/requirements.txt
+python kaggle/01_load_raw.py ~/Downloads/kaggle_nba
+psql -f kaggle/02_quality_checks.sql
+psql -f kaggle/03_clean.sql
+psql -f kaggle/04_show_results.sql
+```
+
+See [`kaggle/README.md`](kaggle/README.md) for getting the data, connection settings, and pgAdmin instructions. `03_clean.sql` rebuilds the whole `clean` schema, so run steps 01–04 only in a fresh database, before the integration steps 05–09.
+
 ## Injury report pipeline (Milestone 2)
 
 The NBA injury report pipeline lives in [`injury_reports/`](injury_reports/). It downloads and preserves NBA PDF reports, extracts and cleans injury rows, checks data quality, and can load results into PostgreSQL. Source PDFs and generated CSVs are under [`data/`](data/).
