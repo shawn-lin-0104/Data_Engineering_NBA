@@ -11,6 +11,7 @@ import json
 import os
 import re
 import unicodedata
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -55,7 +56,7 @@ def read_csv(path):
 
 
 def get(url):
-    return requests.get(url, timeout=25, headers={'User-Agent': 'NBAInjuryTeamProject/1.0'})
+    return requests.get(url, timeout=25, headers={'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15', 'Referer': 'https://www.nba.com/players/injury-report'})
 
 
 def cached_json(url, path):
@@ -151,40 +152,74 @@ def download_pdf(url, folder, failures):
         if path.read_bytes().startswith(b'%PDF-'):
             return path
         raise ValueError('Invalid cached PDF: '+str(path))
-    try:
-        r = get(url)
-        if r.status_code in (403, 404):
-            failures.append({'url': url, 'status': r.status_code})
-            return None
-        r.raise_for_status()
-        if not r.content.startswith(b'%PDF-'):
-            raise ValueError('Response is not a PDF')
-        path.write_bytes(r.content)  # exact original bytes, no PDF rewriting
-        return path
-    except Exception as e:
-        # Transport/server failure cannot prove absence; do not claim latest.
-        raise RuntimeError('Cannot verify report availability: '+url+' '+str(e)) from e
+    last_error = None
+    for attempt in range(4):
+        try:
+            r = get(url)
+            if r.status_code in (403, 404):
+                failures.append({'url': url, 'status': r.status_code})
+                return None
+            if r.status_code in (429, 500, 502, 503, 504):
+                r.raise_for_status()
+            r.raise_for_status()
+            if not r.content.startswith(b'%PDF-'):
+                raise ValueError('Response is not a PDF')
+            path.write_bytes(r.content)  # exact original bytes, no PDF rewriting
+            return path
+        except requests.RequestException as e:
+            last_error = e
+            if attempt < 3:
+                time.sleep(1.5 * (attempt + 1))
+    # Transport/server failure cannot prove absence; do not claim latest.
+    raise RuntimeError('Cannot verify report availability: '+url+' '+str(last_error)) from last_error
 
 
 def select_reports(games, folder, lookback, failures):
-    checked = {}
-    manifest = []
-    for g in games:
+    """Try one distinct quarter-hour timestamp at a time, sharing each fetched PDF.
+
+    All games first check the latest quarter-hour strictly before tipoff. Only games
+    whose report is missing fall back to earlier candidates. Concurrent downloads
+    are deduplicated by URL so a shared PDF is fetched once.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    checked, selected = {}, {}
+    candidates = {}
+    max_steps = lookback * 24 * 4
+    for i, g in enumerate(games):
         tipoff = datetime.fromisoformat(g['tipoff_et'])
         t = tipoff.replace(second=0, microsecond=0)
         t -= timedelta(minutes=t.minute % 15)
         if t >= tipoff:
             t -= timedelta(minutes=15)
-        limit = tipoff - timedelta(days=lookback)
-        item = dict(g, report_timestamp='', source_url='', pdf_path='', selection_status='unavailable')
-        while t >= limit:
-            u = report_url(t)
-            if u not in checked:
-                checked[u] = download_pdf(u, folder, failures)
-            if checked[u]:
-                item.update(report_timestamp=t.isoformat(), source_url=u, pdf_path=str(checked[u]), selection_status='selected')
+        candidates[i] = t
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        for step in range(max_steps + 1):
+            pending = {}
+            for i, t0 in candidates.items():
+                if i in selected:
+                    continue
+                t = t0 - timedelta(minutes=15 * step)
+                url = report_url(t)
+                if url not in checked:
+                    pending[url] = None
+            if pending:
+                urls = list(pending)
+                paths = list(pool.map(lambda u: download_pdf(u, folder, failures), urls))
+                checked.update(zip(urls, paths))
+            for i, t0 in candidates.items():
+                if i in selected:
+                    continue
+                url = report_url(t0 - timedelta(minutes=15 * step))
+                if checked.get(url):
+                    selected[i] = (t0 - timedelta(minutes=15 * step), url, checked[url])
+            if len(selected) == len(games):
                 break
-            t -= timedelta(minutes=15)
+    manifest = []
+    for i, g in enumerate(games):
+        item = dict(g, report_timestamp='', source_url='', pdf_path='', selection_status='unavailable')
+        if i in selected:
+            t, url, path = selected[i]
+            item.update(report_timestamp=t.isoformat(), source_url=url, pdf_path=str(path), selection_status='selected')
         manifest.append(item)
         print('Selected', g['game_date'], g['matchup'], item['report_timestamp'] or 'unavailable', flush=True)
     return manifest

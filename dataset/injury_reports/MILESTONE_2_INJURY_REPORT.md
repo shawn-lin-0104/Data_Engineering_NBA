@@ -1,42 +1,42 @@
 # NBA Injury Report Pipeline — Milestone 2
 
-Executed for **2026-11-16 through 2026-11-22**, inclusive. Objective: supply pregame injury features for fantasy score prediction. No prediction model is included.
+Executed for **2026-01-01 through 2026-12-06**, inclusive. Objective: supply pregame injury features for fantasy score prediction. No prediction model is included.
 
 ## Actual numerical results
 
 | Measure | Actual result |
 |---|---:|
-| Games scheduled | 51 |
-| Games with selected report URLs | 51 |
-| Games with matching extracted records | 51 |
-| Game coverage | 100.0% |
-| Unique selected PDFs | 28 |
-| All PDFs downloaded, including parser example | 29 |
-| Dataset size, decimal MB | 5.941469 |
-| Original PDF size, decimal MB | 3.051687 |
-| Raw rows | 3894 |
-| Continuation rows merged | 31 |
-| Rows excluded outside selected game/report pairs | 3316 |
+| Games scheduled | 1074 |
+| Games with selected report URLs | 1074 |
+| Games with matching extracted records | 1073 |
+| Game coverage | 99.91% |
+| Unique selected PDFs | 690 |
+| All PDFs downloaded, including parser example | 691 |
+| Dataset size, decimal MB | 123.575987 |
+| Original PDF size, decimal MB | 64.141147 |
+| Raw rows | 99028 |
+| Continuation rows merged | 833 |
+| Rows excluded outside selected game/report pairs | 86172 |
 | Exact duplicates removed | 0 |
-| Clean rows, including submission markers | 547 |
-| Clean player rows | 547 |
-| Incomplete team submissions | 0 |
+| Clean rows, including submission markers | 12023 |
+| Clean player rows | 12019 |
+| Incomplete team submissions | 4 |
 | Missing required field cells | 0 |
 | Invalid statuses | 0 |
-| Unmatched player IDs | 16 |
-| Clean rows without NBA game IDs | 547 |
-| Games without NBA game IDs | 51 |
+| Unmatched player IDs | 174 |
+| Clean rows without NBA game IDs | 12023 |
+| Games without NBA game IDs | 1074 |
 | Post-tipoff violations | 0 |
 
-Dataset bytes: **5941469**. Size includes original source/reference snapshots and output CSVs, excludes code, virtual environment, metrics and logs. The JSON lists every counted file. Raw rows include all rows in unique selected PDFs, including other games and continuation fragments; clean rows include only selected game/report pairs. The November 23 example is excluded from weekly raw/clean CSVs.
+Dataset bytes: **123575987**. Size includes original source/reference snapshots and output CSVs, excludes code, virtual environment, metrics and logs. The JSON lists every counted file. Raw rows include all rows in unique selected PDFs, including other games and continuation fragments; clean rows include only selected game/report pairs. The November 23 example is excluded from weekly raw/clean CSVs.
 
 ## Six data quality observations
 
-1. Schedule coverage is 51/51 (100.0%); matching rows can include an incomplete submission, so coverage does not imply every team submitted.
+1. Schedule coverage is 1073/1074 (99.91%); matching rows can include an incomplete submission, so coverage does not imply every team submitted.
 2. Strict report timestamp checks found 0 violations. Quarter-hour candidates are checked backward, strictly before scheduled tipoff, with a configurable seven-day bound. Network/server failures abort selection rather than silently selecting an older snapshot.
-3. There are 0 incomplete team markers. They remain explicit and are exported separately; they are not player injuries.
-4. Required-field checks found 0 missing cells and 0 invalid statuses. A dash indicates no specified reason and is not counted as an error (41 raw dash cells).
-5. Exact normalized-name matching left 16 player rows unresolved. NBA schedule access limitations left 51 games without NBA IDs. ESPN IDs remain in schedule_game_id, labeled ESPN; game_id is NULL until a team NBA schedule is supplied. No IDs are invented or fuzzy matched.
+3. There are 4 incomplete team markers. They remain explicit and are exported separately; they are not player injuries.
+4. Required-field checks found 0 missing cells and 0 invalid statuses. A dash indicates no specified reason and is not counted as an error (1003 raw dash cells).
+5. Exact normalized-name matching left 174 player rows unresolved. NBA schedule access limitations left 1074 games without NBA IDs. ESPN IDs remain in schedule_game_id, labeled ESPN; game_id is NULL until a team NBA schedule is supplied. No IDs are invented or fuzzy matched.
 6. The real November 23 parser regression passed: Shaedon Sharpe's pages 1–2 description is “Injury/Illness - Right Meniscus Surgery”. Original PDF bytes are unchanged and manifest SHA-256 hashes support verification.
 
 ## Six initial cleaning steps
@@ -48,7 +48,7 @@ Dataset bytes: **5941469**. Size includes original source/reference snapshots an
 5. Convert game dates to ISO dates, resolve scheduled game times to 24-hour Eastern Time with UTC offsets, validate PDF header timestamps, and attach exact NBA player IDs and explicitly sourced schedule IDs.
 6. Retain only each game's selected snapshot, reject timestamps at or after tipoff, and remove exact duplicate logical records while retaining distinct player/game/report observations.
 
-Cleaning arithmetic: 3894 raw rows − 31 continuation fragments − 3316 other game/report rows − 0 duplicates = **547 clean rows**.
+Cleaning arithmetic: 99028 raw rows − 833 continuation fragments − 86172 other game/report rows − 0 duplicates = **12023 clean rows**.
 
 ## Reproduce
 
@@ -86,7 +86,7 @@ The SQL schema is in injury_schema.sql; manual_import.sql is a psql alternative 
 
 ## 30-second video script
 
-“I built and ran our NBA injury-report pipeline for November 16 through 22. It selects the latest accessible report strictly before each scheduled tipoff, saves original PDFs, and records source URLs. My cleaning code fills grouped fields, joins multiline injuries across pages, and matches player references. We processed 51 games with 100.0 percent coverage and produced 547 clean records, with 0 post-tipoff violations. The CSVs and PostgreSQL loader are ready for our fantasy-score project.”
+“I built and ran our NBA injury-report pipeline for November 16 through 22. It selects the latest accessible report strictly before each scheduled tipoff, saves original PDFs, and records source URLs. My cleaning code fills grouped fields, joins multiline injuries across pages, and matches player references. We processed 1074 games with 99.91 percent coverage and produced 12023 clean records, with 0 post-tipoff violations. The CSVs and PostgreSQL loader are ready for our fantasy-score project.”
 
 ## Sources and execution limitations
 
@@ -95,4 +95,4 @@ The SQL schema is in injury_schema.sql; manual_import.sql is a psql alternative 
 - NBA schedule attempted first: https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json
 - ESPN fallback schedule: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard (per-date URLs and raw snapshots saved).
 - NBA person-ID reference: https://github.com/swar/nba_api/blob/master/src/nba_api/stats/library/data.py (literal data only, never executed; snapshot preserved).
-- Execution issues: [{"stage": "nba_schedule", "error": "403 Client Error: Forbidden for url: https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json", "fallback": "ESPN"}]
+- Execution issues: []

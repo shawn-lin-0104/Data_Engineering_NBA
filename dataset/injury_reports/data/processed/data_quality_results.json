@@ -1,21 +1,21 @@
 {
-  "date_start": "2026-11-16",
-  "date_end": "2026-11-22",
+  "date_start": "2026-01-01",
+  "date_end": "2026-12-06",
   "timezone": "America/New_York",
-  "total_games": 51,
-  "games_with_selected_reports": 51,
-  "games_with_matched_injury_reports": 51,
-  "unique_selected_pdfs": 28,
-  "unique_pdfs_downloaded": 29,
+  "total_games": 1074,
+  "games_with_selected_reports": 1074,
+  "games_with_matched_injury_reports": 1073,
+  "unique_selected_pdfs": 690,
+  "unique_pdfs_downloaded": 691,
   "parser_validation_pdfs": 1,
-  "pdf_size_bytes": 3051687,
-  "raw_record_count": 3894,
-  "cleaned_record_count": 547,
-  "cleaned_player_record_count": 547,
+  "pdf_size_bytes": 64141147,
+  "raw_record_count": 99028,
+  "cleaned_record_count": 12023,
+  "cleaned_player_record_count": 12019,
   "duplicates_removed": 0,
-  "rows_excluded_not_selected": 3316,
-  "continuation_rows_merged": 31,
-  "incomplete_team_submissions": 0,
+  "rows_excluded_not_selected": 86172,
+  "continuation_rows_merged": 833,
+  "incomplete_team_submissions": 4,
   "missing_required_fields": {
     "game_date": 0,
     "game_time": 0,
@@ -29,13 +29,13 @@
     "current_status": 0
   },
   "invalid_injury_statuses": 0,
-  "unmatched_player_ids": 16,
-  "unmatched_game_ids": 547,
-  "games_without_nba_game_id": 51,
+  "unmatched_player_ids": 174,
+  "unmatched_game_ids": 12023,
+  "games_without_nba_game_id": 1074,
   "post_tipoff_timestamp_violations": 0,
-  "game_coverage_percentage": 100.0,
-  "dash_reasons_no_error": 41,
-  "unavailable_report_requests": 0,
+  "game_coverage_percentage": 99.91,
+  "dash_reasons_no_error": 1003,
+  "unavailable_report_requests": 16,
   "example_parser_test": {
     "passed": true,
     "player": "Shaedon Sharpe",
@@ -46,34 +46,28 @@
     "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-23_06_30PM.pdf"
   },
   "database_status": "not_loaded_no_credentials",
-  "errors": [
-    {
-      "stage": "nba_schedule",
-      "error": "403 Client Error: Forbidden for url: https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json",
-      "fallback": "ESPN"
-    }
-  ],
-  "generated_at": "2026-11-24T01:14:36.503825+00:00",
-  "dataset_size_bytes": 5941469,
-  "total_dataset_size_mb": 5.941469,
-  "pdf_size_mb": 3.051687,
+  "errors": [],
+  "generated_at": "2026-12-06T22:03:15.596952+00:00",
+  "dataset_size_bytes": 123575987,
+  "total_dataset_size_mb": 123.575987,
+  "pdf_size_mb": 64.141147,
   "dataset_size_definition": "Decimal MB (1,000,000 bytes); files enumerated in dataset_files; excludes code, metrics, logs, venv.",
   "dataset_files": [
     {
       "path": "data/processed/game_schedule.csv",
-      "bytes": 8242
+      "bytes": 171922
     },
     {
       "path": "data/processed/incomplete_team_submissions.csv",
-      "bytes": 208
+      "bytes": 1356
     },
     {
       "path": "data/processed/injury_reports_clean.csv",
-      "bytes": 185922
+      "bytes": 4078776
     },
     {
       "path": "data/processed/injury_reports_raw.csv",
-      "bytes": 967474
+      "bytes": 24627311
     },
     {
       "path": "data/processed/player_reference.csv",
@@ -81,7 +75,2443 @@
     },
     {
       "path": "data/processed/report_manifest.csv",
-      "bytes": 21199
+      "bytes": 442589
+    },
+    {
+      "path": "data/processed/schedule_2025_26_through_2026_12_06.csv",
+      "bytes": 252104
+    },
+    {
+      "path": "data/processed/schedule_2026_01_01_to_2026_12_06.csv",
+      "bytes": 171922
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-01_05_45PM.pdf",
+      "bytes": 83940
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-01_06_45PM.pdf",
+      "bytes": 85993
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-01_08_15PM.pdf",
+      "bytes": 89815
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-01_09_45PM.pdf",
+      "bytes": 89843
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-01_10_15PM.pdf",
+      "bytes": 89555
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-02_06_45PM.pdf",
+      "bytes": 89006
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-02_07_15PM.pdf",
+      "bytes": 89154
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-02_07_45PM.pdf",
+      "bytes": 89737
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-02_08_45PM.pdf",
+      "bytes": 92051
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-02_09_45PM.pdf",
+      "bytes": 92304
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-02_10_15PM.pdf",
+      "bytes": 92022
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-03_04_45PM.pdf",
+      "bytes": 84380
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-03_07_15PM.pdf",
+      "bytes": 88690
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-03_07_45PM.pdf",
+      "bytes": 89212
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-03_08_15PM.pdf",
+      "bytes": 90436
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-03_09_45PM.pdf",
+      "bytes": 91371
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-03_10_15PM.pdf",
+      "bytes": 91092
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-04_01_45PM.pdf",
+      "bytes": 79860
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-04_02_45PM.pdf",
+      "bytes": 80705
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-04_03_15PM.pdf",
+      "bytes": 81172
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-04_05_45PM.pdf",
+      "bytes": 84448
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-04_07_45PM.pdf",
+      "bytes": 86525
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-04_08_45PM.pdf",
+      "bytes": 89697
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-04_09_15PM.pdf",
+      "bytes": 89623
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-05_06_45PM.pdf",
+      "bytes": 86990
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-05_07_15PM.pdf",
+      "bytes": 88315
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-05_07_45PM.pdf",
+      "bytes": 88410
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-05_08_15PM.pdf",
+      "bytes": 88464
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-05_09_45PM.pdf",
+      "bytes": 88485
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-06_06_45PM.pdf",
+      "bytes": 88861
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-06_07_45PM.pdf",
+      "bytes": 89875
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-06_10_45PM.pdf",
+      "bytes": 92009
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-07_06_45PM.pdf",
+      "bytes": 91905
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-07_07_15PM.pdf",
+      "bytes": 91804
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-07_07_45PM.pdf",
+      "bytes": 91896
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-07_09_15PM.pdf",
+      "bytes": 91930
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-07_09_45PM.pdf",
+      "bytes": 92029
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-08_06_45PM.pdf",
+      "bytes": 85265
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-08_07_45PM.pdf",
+      "bytes": 87306
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-08_08_45PM.pdf",
+      "bytes": 89147
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-09_06_45PM.pdf",
+      "bytes": 90742
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-09_07_15PM.pdf",
+      "bytes": 92771
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-09_07_45PM.pdf",
+      "bytes": 92832
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-09_08_45PM.pdf",
+      "bytes": 93141
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-09_09_45PM.pdf",
+      "bytes": 92905
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-09_10_15PM.pdf",
+      "bytes": 92790
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-10_06_45PM.pdf",
+      "bytes": 88287
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-10_07_15PM.pdf",
+      "bytes": 89184
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-10_07_45PM.pdf",
+      "bytes": 89283
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-10_09_15PM.pdf",
+      "bytes": 89909
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-10_12_45PM.pdf",
+      "bytes": 76094
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-11_02_45PM.pdf",
+      "bytes": 82044
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-11_03_15PM.pdf",
+      "bytes": 82077
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-11_05_45PM.pdf",
+      "bytes": 85557
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-11_06_45PM.pdf",
+      "bytes": 86464
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-11_07_45PM.pdf",
+      "bytes": 86519
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-11_08_15PM.pdf",
+      "bytes": 88761
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-11_08_45PM.pdf",
+      "bytes": 88986
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-12_06_45PM.pdf",
+      "bytes": 82807
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-12_07_15PM.pdf",
+      "bytes": 82751
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-12_08_15PM.pdf",
+      "bytes": 85745
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-12_09_45PM.pdf",
+      "bytes": 85839
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-12_10_15PM.pdf",
+      "bytes": 85570
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-13_07_15PM.pdf",
+      "bytes": 83465
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-13_07_45PM.pdf",
+      "bytes": 83983
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-13_10_15PM.pdf",
+      "bytes": 85809
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-13_10_45PM.pdf",
+      "bytes": 85911
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-14_06_45PM.pdf",
+      "bytes": 84324
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-14_07_45PM.pdf",
+      "bytes": 85981
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-14_09_15PM.pdf",
+      "bytes": 89223
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-14_09_45PM.pdf",
+      "bytes": 89419
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-14_10_15PM.pdf",
+      "bytes": 89236
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-15_01_45PM.pdf",
+      "bytes": 77321
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-15_06_45PM.pdf",
+      "bytes": 89149
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-15_07_15PM.pdf",
+      "bytes": 89106
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-15_07_45PM.pdf",
+      "bytes": 89870
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-15_08_15PM.pdf",
+      "bytes": 89934
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-15_09_45PM.pdf",
+      "bytes": 89959
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-15_10_15PM.pdf",
+      "bytes": 89672
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-16_06_45PM.pdf",
+      "bytes": 86094
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-16_07_15PM.pdf",
+      "bytes": 86069
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-16_09_15PM.pdf",
+      "bytes": 89327
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-16_09_45PM.pdf",
+      "bytes": 89433
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-17_04_45PM.pdf",
+      "bytes": 85927
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-17_07_15PM.pdf",
+      "bytes": 88000
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-17_07_45PM.pdf",
+      "bytes": 88765
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-17_08_15PM.pdf",
+      "bytes": 88907
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-17_08_45PM.pdf",
+      "bytes": 88994
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-17_09_45PM.pdf",
+      "bytes": 88921
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-18_06_45PM.pdf",
+      "bytes": 90054
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-18_07_45PM.pdf",
+      "bytes": 90121
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-18_08_45PM.pdf",
+      "bytes": 91268
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-18_09_15PM.pdf",
+      "bytes": 91327
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-18_11_45AM.pdf",
+      "bytes": 72052
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_02_15PM.pdf",
+      "bytes": 82224
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_02_45PM.pdf",
+      "bytes": 82330
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_04_45PM.pdf",
+      "bytes": 83025
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_06_45PM.pdf",
+      "bytes": 85975
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_07_15PM.pdf",
+      "bytes": 85951
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_07_45PM.pdf",
+      "bytes": 86825
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_09_45PM.pdf",
+      "bytes": 86729
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-19_12_45PM.pdf",
+      "bytes": 80461
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-20_06_45PM.pdf",
+      "bytes": 84998
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-20_07_45PM.pdf",
+      "bytes": 85060
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-20_08_45PM.pdf",
+      "bytes": 85223
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-20_09_45PM.pdf",
+      "bytes": 85138
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-21_06_45PM.pdf",
+      "bytes": 85191
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-21_07_15PM.pdf",
+      "bytes": 86924
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-21_07_45PM.pdf",
+      "bytes": 89054
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-21_09_15PM.pdf",
+      "bytes": 89606
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-21_09_45PM.pdf",
+      "bytes": 89712
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-22_06_45PM.pdf",
+      "bytes": 89862
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-22_07_15PM.pdf",
+      "bytes": 90315
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-22_07_45PM.pdf",
+      "bytes": 90413
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-22_08_45PM.pdf",
+      "bytes": 90483
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-22_09_45PM.pdf",
+      "bytes": 90398
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-23_06_45PM.pdf",
+      "bytes": 88640
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-23_07_15PM.pdf",
+      "bytes": 91365
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-23_07_45PM.pdf",
+      "bytes": 91463
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-23_09_15PM.pdf",
+      "bytes": 91429
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-23_09_45PM.pdf",
+      "bytes": 91539
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-24_02_45PM.pdf",
+      "bytes": 77265
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-24_05_15PM.pdf",
+      "bytes": 80703
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-24_06_45PM.pdf",
+      "bytes": 86087
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-24_07_45PM.pdf",
+      "bytes": 86431
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-24_08_15PM.pdf",
+      "bytes": 87083
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-24_09_15PM.pdf",
+      "bytes": 87117
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-24_11_45AM.pdf",
+      "bytes": 76551
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-25_02_45PM.pdf",
+      "bytes": 76472
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-25_03_15PM.pdf",
+      "bytes": 77745
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-25_05_15PM.pdf",
+      "bytes": 82491
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-25_06_45PM.pdf",
+      "bytes": 83589
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-25_07_45PM.pdf",
+      "bytes": 83644
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-25_08_45PM.pdf",
+      "bytes": 83809
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-26_01_15PM.pdf",
+      "bytes": 73548
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-26_02_45PM.pdf",
+      "bytes": 76892
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-26_06_45PM.pdf",
+      "bytes": 83098
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-26_07_45PM.pdf",
+      "bytes": 86936
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-26_09_15PM.pdf",
+      "bytes": 87049
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-27_06_45PM.pdf",
+      "bytes": 89257
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-27_07_15PM.pdf",
+      "bytes": 89955
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-27_07_45PM.pdf",
+      "bytes": 90066
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-27_08_45PM.pdf",
+      "bytes": 90299
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-27_09_45PM.pdf",
+      "bytes": 90218
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-28_06_45PM.pdf",
+      "bytes": 90124
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-28_07_15PM.pdf",
+      "bytes": 91794
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-28_07_45PM.pdf",
+      "bytes": 92254
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-28_08_15PM.pdf",
+      "bytes": 92072
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-28_08_45PM.pdf",
+      "bytes": 92175
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-28_09_30PM.pdf",
+      "bytes": 92257
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-29_06_45PM.pdf",
+      "bytes": 88913
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-29_07_45PM.pdf",
+      "bytes": 92177
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-29_08_15PM.pdf",
+      "bytes": 92159
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-29_08_45PM.pdf",
+      "bytes": 92257
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-29_09_15PM.pdf",
+      "bytes": 91913
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-30_06_45PM.pdf",
+      "bytes": 88788
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-30_07_15PM.pdf",
+      "bytes": 88755
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-30_08_45PM.pdf",
+      "bytes": 89002
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-30_09_15PM.pdf",
+      "bytes": 88814
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-30_09_45PM.pdf",
+      "bytes": 88921
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-31_06_45PM.pdf",
+      "bytes": 84328
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-31_07_15PM.pdf",
+      "bytes": 86359
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-31_07_45PM.pdf",
+      "bytes": 86657
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-31_08_15PM.pdf",
+      "bytes": 89380
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-01-31_11_45AM.pdf",
+      "bytes": 74482
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-01_03_15PM.pdf",
+      "bytes": 80778
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-01_05_45PM.pdf",
+      "bytes": 84068
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-01_06_45PM.pdf",
+      "bytes": 86405
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-01_07_45PM.pdf",
+      "bytes": 86566
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-01_08_45PM.pdf",
+      "bytes": 88104
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-01_09_15PM.pdf",
+      "bytes": 87921
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-02_02_45PM.pdf",
+      "bytes": 70033
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-02_06_45PM.pdf",
+      "bytes": 85922
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-02_07_15PM.pdf",
+      "bytes": 85964
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-02_09_45PM.pdf",
+      "bytes": 86901
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-03_06_45PM.pdf",
+      "bytes": 88914
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-03_07_15PM.pdf",
+      "bytes": 88948
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-03_07_45PM.pdf",
+      "bytes": 89399
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-03_09_45PM.pdf",
+      "bytes": 92162
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-03_10_45PM.pdf",
+      "bytes": 92050
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-04_06_45PM.pdf",
+      "bytes": 86659
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-04_07_15PM.pdf",
+      "bytes": 88456
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-04_07_45PM.pdf",
+      "bytes": 88614
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-04_09_15PM.pdf",
+      "bytes": 89297
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-04_09_45PM.pdf",
+      "bytes": 89191
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-04_10_15PM.pdf",
+      "bytes": 89082
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-05_06_45PM.pdf",
+      "bytes": 86951
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-05_07_15PM.pdf",
+      "bytes": 86997
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-05_07_45PM.pdf",
+      "bytes": 87022
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-05_08_15PM.pdf",
+      "bytes": 90015
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-05_09_45PM.pdf",
+      "bytes": 89667
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-06_07_15PM.pdf",
+      "bytes": 88441
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-06_07_45PM.pdf",
+      "bytes": 88470
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-06_09_45PM.pdf",
+      "bytes": 91020
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_02_45PM.pdf",
+      "bytes": 82214
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_03_15PM.pdf",
+      "bytes": 82356
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_05_45PM.pdf",
+      "bytes": 86788
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_06_45PM.pdf",
+      "bytes": 88736
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_07_15PM.pdf",
+      "bytes": 88693
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_07_45PM.pdf",
+      "bytes": 88716
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_08_15PM.pdf",
+      "bytes": 89054
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_08_45PM.pdf",
+      "bytes": 89122
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-07_09_45PM.pdf",
+      "bytes": 89029
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-08_01_45PM.pdf",
+      "bytes": 73552
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-08_02_45PM.pdf",
+      "bytes": 74186
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-08_12_15PM.pdf",
+      "bytes": 73447
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-09_06_45PM.pdf",
+      "bytes": 85167
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-09_07_15PM.pdf",
+      "bytes": 86079
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-09_07_45PM.pdf",
+      "bytes": 86114
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-09_08_45PM.pdf",
+      "bytes": 86259
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-09_09_45PM.pdf",
+      "bytes": 86291
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-10_07_15PM.pdf",
+      "bytes": 88632
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-10_07_45PM.pdf",
+      "bytes": 89297
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-10_08_45PM.pdf",
+      "bytes": 89461
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-10_10_15PM.pdf",
+      "bytes": 89185
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-11_06_45PM.pdf",
+      "bytes": 90959
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-11_07_15PM.pdf",
+      "bytes": 90904
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-11_07_45PM.pdf",
+      "bytes": 91105
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-11_08_45PM.pdf",
+      "bytes": 92332
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-11_09_45PM.pdf",
+      "bytes": 92217
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-12_07_15PM.pdf",
+      "bytes": 65243
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-12_08_45PM.pdf",
+      "bytes": 65284
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-12_09_45PM.pdf",
+      "bytes": 65204
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-19_06_45PM.pdf",
+      "bytes": 88178
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-19_07_15PM.pdf",
+      "bytes": 88212
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-19_07_45PM.pdf",
+      "bytes": 88661
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-19_08_15PM.pdf",
+      "bytes": 88722
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-19_09_45PM.pdf",
+      "bytes": 88585
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-19_10_15PM.pdf",
+      "bytes": 88464
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-20_06_45PM.pdf",
+      "bytes": 87313
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-20_07_15PM.pdf",
+      "bytes": 87761
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-20_07_45PM.pdf",
+      "bytes": 87797
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-20_09_45PM.pdf",
+      "bytes": 87878
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-20_10_00PM.pdf",
+      "bytes": 87546
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-21_04_45PM.pdf",
+      "bytes": 81788
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-21_06_45PM.pdf",
+      "bytes": 87704
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-21_07_45PM.pdf",
+      "bytes": 89174
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-21_08_15PM.pdf",
+      "bytes": 90699
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_03_15PM.pdf",
+      "bytes": 83549
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_04_45PM.pdf",
+      "bytes": 85052
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_05_45PM.pdf",
+      "bytes": 86060
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_06_15PM.pdf",
+      "bytes": 88313
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_06_45PM.pdf",
+      "bytes": 88350
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_07_45PM.pdf",
+      "bytes": 88393
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_08_45PM.pdf",
+      "bytes": 88727
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-22_12_45PM.pdf",
+      "bytes": 79572
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-23_06_45PM.pdf",
+      "bytes": 86391
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-23_07_45PM.pdf",
+      "bytes": 89389
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-23_09_15PM.pdf",
+      "bytes": 89633
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-24_06_45PM.pdf",
+      "bytes": 91281
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-24_07_15PM.pdf",
+      "bytes": 91344
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-24_07_45PM.pdf",
+      "bytes": 91285
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-24_08_45PM.pdf",
+      "bytes": 91440
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-24_09_45PM.pdf",
+      "bytes": 91349
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-24_10_15PM.pdf",
+      "bytes": 91246
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-25_07_15PM.pdf",
+      "bytes": 90452
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-25_07_45PM.pdf",
+      "bytes": 90916
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-25_09_45PM.pdf",
+      "bytes": 91475
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-26_06_45PM.pdf",
+      "bytes": 89362
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-26_07_15PM.pdf",
+      "bytes": 89402
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-26_07_45PM.pdf",
+      "bytes": 89433
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-26_08_15PM.pdf",
+      "bytes": 89542
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-26_08_45PM.pdf",
+      "bytes": 89580
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-26_09_45PM.pdf",
+      "bytes": 89752
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-27_06_45PM.pdf",
+      "bytes": 78931
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-27_07_15PM.pdf",
+      "bytes": 80134
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-27_07_45PM.pdf",
+      "bytes": 80169
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-27_08_15PM.pdf",
+      "bytes": 80642
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-27_09_45PM.pdf",
+      "bytes": 80591
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-28_03_15PM.pdf",
+      "bytes": 74399
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-28_06_45PM.pdf",
+      "bytes": 89920
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-28_08_15PM.pdf",
+      "bytes": 91169
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-28_09_15PM.pdf",
+      "bytes": 91335
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-02-28_12_45PM.pdf",
+      "bytes": 74373
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-01_03_15PM.pdf",
+      "bytes": 83391
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-01_04_45PM.pdf",
+      "bytes": 84987
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-01_05_45PM.pdf",
+      "bytes": 86039
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-01_07_45PM.pdf",
+      "bytes": 87627
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-01_08_45PM.pdf",
+      "bytes": 89041
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-01_09_15PM.pdf",
+      "bytes": 88852
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-01_12_45PM.pdf",
+      "bytes": 81981
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-02_06_45PM.pdf",
+      "bytes": 84934
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-02_07_15PM.pdf",
+      "bytes": 85341
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-02_08_45PM.pdf",
+      "bytes": 86318
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-02_09_45PM.pdf",
+      "bytes": 86398
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-03_06_45PM.pdf",
+      "bytes": 85708
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-03_07_15PM.pdf",
+      "bytes": 85922
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-03_07_45PM.pdf",
+      "bytes": 85956
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-03_10_15PM.pdf",
+      "bytes": 88129
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-03_10_45PM.pdf",
+      "bytes": 88231
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-04_06_45PM.pdf",
+      "bytes": 88415
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-04_07_15PM.pdf",
+      "bytes": 88573
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-04_07_45PM.pdf",
+      "bytes": 88707
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-04_09_15PM.pdf",
+      "bytes": 89468
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-04_10_15PM.pdf",
+      "bytes": 89463
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-05_06_45PM.pdf",
+      "bytes": 85482
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-05_07_15PM.pdf",
+      "bytes": 85526
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-05_07_45PM.pdf",
+      "bytes": 85545
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-05_08_45PM.pdf",
+      "bytes": 86798
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-05_09_45PM.pdf",
+      "bytes": 86717
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-06_06_45PM.pdf",
+      "bytes": 86197
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-06_07_45PM.pdf",
+      "bytes": 86276
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-06_08_45PM.pdf",
+      "bytes": 86407
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-06_09_15PM.pdf",
+      "bytes": 86296
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-06_10_15PM.pdf",
+      "bytes": 86128
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-07_02_45PM.pdf",
+      "bytes": 76381
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-07_05_45PM.pdf",
+      "bytes": 83301
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-07_07_45PM.pdf",
+      "bytes": 88109
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-07_08_15PM.pdf",
+      "bytes": 90025
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-08_03_15PM.pdf",
+      "bytes": 83543
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-08_05_45PM.pdf",
+      "bytes": 88653
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-08_06_45PM.pdf",
+      "bytes": 89310
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-08_07_45PM.pdf",
+      "bytes": 91578
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-08_08_45PM.pdf",
+      "bytes": 91829
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-08_09_45PM.pdf",
+      "bytes": 91982
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-08_12_45PM.pdf",
+      "bytes": 81030
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-09_06_45PM.pdf",
+      "bytes": 83529
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-09_07_15PM.pdf",
+      "bytes": 83564
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-09_08_45PM.pdf",
+      "bytes": 89892
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-09_09_45PM.pdf",
+      "bytes": 89758
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-10_06_45PM.pdf",
+      "bytes": 104108
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-10_07_15PM.pdf",
+      "bytes": 105742
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-10_07_45PM.pdf",
+      "bytes": 105839
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-10_09_45PM.pdf",
+      "bytes": 106237
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-10_10_45PM.pdf",
+      "bytes": 106281
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-11_07_15PM.pdf",
+      "bytes": 103503
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-11_07_45PM.pdf",
+      "bytes": 105854
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-11_08_45PM.pdf",
+      "bytes": 106343
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-11_09_45PM.pdf",
+      "bytes": 106406
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-11_10_15PM.pdf",
+      "bytes": 106120
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-12_06_45PM.pdf",
+      "bytes": 103436
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-12_07_15PM.pdf",
+      "bytes": 103399
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-12_07_45PM.pdf",
+      "bytes": 103497
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-12_08_45PM.pdf",
+      "bytes": 92454
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-12_09_15PM.pdf",
+      "bytes": 92158
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-12_10_15PM.pdf",
+      "bytes": 91976
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-13_07_15PM.pdf",
+      "bytes": 90865
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-13_07_45PM.pdf",
+      "bytes": 91859
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-13_09_45PM.pdf",
+      "bytes": 94346
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-13_10_15PM.pdf",
+      "bytes": 94064
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-14_02_45PM.pdf",
+      "bytes": 77275
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-14_03_15PM.pdf",
+      "bytes": 77268
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-14_05_45PM.pdf",
+      "bytes": 85983
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-14_07_45PM.pdf",
+      "bytes": 88979
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-14_08_15PM.pdf",
+      "bytes": 90027
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-14_10_15PM.pdf",
+      "bytes": 90703
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-14_12_45PM.pdf",
+      "bytes": 76198
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-15_03_15PM.pdf",
+      "bytes": 81841
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-15_05_45PM.pdf",
+      "bytes": 88619
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-15_07_45PM.pdf",
+      "bytes": 91827
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-15_09_45PM.pdf",
+      "bytes": 92236
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-15_12_45PM.pdf",
+      "bytes": 79370
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-16_06_45PM.pdf",
+      "bytes": 89642
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-16_07_15PM.pdf",
+      "bytes": 91265
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-16_07_45PM.pdf",
+      "bytes": 91508
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-16_09_15PM.pdf",
+      "bytes": 91645
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-16_09_45PM.pdf",
+      "bytes": 91755
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-17_06_45PM.pdf",
+      "bytes": 94742
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-17_07_15PM.pdf",
+      "bytes": 94614
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-17_07_45PM.pdf",
+      "bytes": 94712
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-17_09_45PM.pdf",
+      "bytes": 94857
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-18_06_45PM.pdf",
+      "bytes": 91082
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-18_07_15PM.pdf",
+      "bytes": 91387
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-18_07_45PM.pdf",
+      "bytes": 91588
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-18_08_15PM.pdf",
+      "bytes": 94007
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-18_09_15PM.pdf",
+      "bytes": 94169
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-19_06_45PM.pdf",
+      "bytes": 89405
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-19_07_45PM.pdf",
+      "bytes": 89443
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-19_08_45PM.pdf",
+      "bytes": 89609
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-19_09_45PM.pdf",
+      "bytes": 89371
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-20_07_15PM.pdf",
+      "bytes": 89824
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-20_07_45PM.pdf",
+      "bytes": 91193
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-20_08_45PM.pdf",
+      "bytes": 92042
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-21_04_45PM.pdf",
+      "bytes": 89034
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-21_06_45PM.pdf",
+      "bytes": 90731
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-21_07_45PM.pdf",
+      "bytes": 91766
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-21_08_15PM.pdf",
+      "bytes": 92010
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-21_09_15PM.pdf",
+      "bytes": 94672
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-21_09_45PM.pdf",
+      "bytes": 94782
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-22_04_45PM.pdf",
+      "bytes": 80558
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-22_05_45PM.pdf",
+      "bytes": 88660
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-22_07_15PM.pdf",
+      "bytes": 89518
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-22_07_45PM.pdf",
+      "bytes": 91066
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-22_08_45PM.pdf",
+      "bytes": 91798
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-23_06_45PM.pdf",
+      "bytes": 89534
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-23_07_15PM.pdf",
+      "bytes": 89577
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-23_07_45PM.pdf",
+      "bytes": 89621
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-23_08_45PM.pdf",
+      "bytes": 91398
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-23_09_15PM.pdf",
+      "bytes": 91460
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-23_09_45PM.pdf",
+      "bytes": 91722
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-23_10_15PM.pdf",
+      "bytes": 91514
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-24_06_45PM.pdf",
+      "bytes": 86444
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-24_07_15PM.pdf",
+      "bytes": 91104
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-24_07_45PM.pdf",
+      "bytes": 92378
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-24_10_45PM.pdf",
+      "bytes": 94778
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-25_06_45PM.pdf",
+      "bytes": 93725
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-25_07_15PM.pdf",
+      "bytes": 93760
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-25_07_45PM.pdf",
+      "bytes": 93925
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-25_08_45PM.pdf",
+      "bytes": 94086
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-25_09_30PM.pdf",
+      "bytes": 94103
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-25_09_45PM.pdf",
+      "bytes": 94211
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-25_10_15PM.pdf",
+      "bytes": 94002
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-26_06_45PM.pdf",
+      "bytes": 82137
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-27_06_45PM.pdf",
+      "bytes": 91750
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-27_07_15PM.pdf",
+      "bytes": 91856
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-27_07_45PM.pdf",
+      "bytes": 91886
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-27_08_15PM.pdf",
+      "bytes": 92539
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-27_08_45PM.pdf",
+      "bytes": 92556
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-27_09_45PM.pdf",
+      "bytes": 92565
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-27_10_15PM.pdf",
+      "bytes": 92358
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-28_02_45PM.pdf",
+      "bytes": 79396
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-28_05_15PM.pdf",
+      "bytes": 86531
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-28_05_45PM.pdf",
+      "bytes": 88299
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-28_07_15PM.pdf",
+      "bytes": 89491
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-28_07_45PM.pdf",
+      "bytes": 89522
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-28_09_45PM.pdf",
+      "bytes": 92285
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-29_03_15PM.pdf",
+      "bytes": 83018
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-29_04_45PM.pdf",
+      "bytes": 85073
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-29_05_45PM.pdf",
+      "bytes": 90787
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-29_06_45PM.pdf",
+      "bytes": 94095
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-29_07_15PM.pdf",
+      "bytes": 95104
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-29_09_45PM.pdf",
+      "bytes": 95303
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-30_06_45PM.pdf",
+      "bytes": 88264
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-30_07_15PM.pdf",
+      "bytes": 88385
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-30_07_45PM.pdf",
+      "bytes": 88419
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-30_08_15PM.pdf",
+      "bytes": 89408
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-30_08_45PM.pdf",
+      "bytes": 89610
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-30_09_15PM.pdf",
+      "bytes": 89486
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-30_09_45PM.pdf",
+      "bytes": 89528
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-31_06_45PM.pdf",
+      "bytes": 102956
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-31_07_15PM.pdf",
+      "bytes": 104730
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-31_07_45PM.pdf",
+      "bytes": 105227
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-31_10_15PM.pdf",
+      "bytes": 107007
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-03-31_10_45PM.pdf",
+      "bytes": 107109
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-01_06_45PM.pdf",
+      "bytes": 102416
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-01_07_15PM.pdf",
+      "bytes": 104753
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-01_07_45PM.pdf",
+      "bytes": 104742
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-01_08_45PM.pdf",
+      "bytes": 105249
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-01_09_45PM.pdf",
+      "bytes": 105171
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-02_06_45PM.pdf",
+      "bytes": 85927
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-02_09_15PM.pdf",
+      "bytes": 88127
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-02_09_45PM.pdf",
+      "bytes": 88284
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-02_10_15PM.pdf",
+      "bytes": 88177
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-03_06_45PM.pdf",
+      "bytes": 85588
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-03_07_15PM.pdf",
+      "bytes": 85687
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-03_07_45PM.pdf",
+      "bytes": 85623
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-03_08_15PM.pdf",
+      "bytes": 85925
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-03_09_45PM.pdf",
+      "bytes": 85777
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-04_02_45PM.pdf",
+      "bytes": 70451
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-04_06_45PM.pdf",
+      "bytes": 86425
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-05_03_15PM.pdf",
+      "bytes": 85843
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-05_05_45PM.pdf",
+      "bytes": 88060
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-05_06_45PM.pdf",
+      "bytes": 89023
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-05_07_15PM.pdf",
+      "bytes": 90452
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-05_08_45PM.pdf",
+      "bytes": 90543
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-05_09_45PM.pdf",
+      "bytes": 90461
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-06_06_45PM.pdf",
+      "bytes": 88293
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-06_07_45PM.pdf",
+      "bytes": 89026
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-06_08_45PM.pdf",
+      "bytes": 91896
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-07_06_45PM.pdf",
+      "bytes": 91837
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-07_07_15PM.pdf",
+      "bytes": 91885
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-07_07_45PM.pdf",
+      "bytes": 91825
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-07_09_45PM.pdf",
+      "bytes": 92092
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-07_10_15PM.pdf",
+      "bytes": 92072
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-07_10_45PM.pdf",
+      "bytes": 92071
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-08_06_45PM.pdf",
+      "bytes": 87793
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-08_08_45PM.pdf",
+      "bytes": 88222
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-08_09_15PM.pdf",
+      "bytes": 88450
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-08_09_45PM.pdf",
+      "bytes": 88381
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-09_06_45PM.pdf",
+      "bytes": 88654
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-09_07_15PM.pdf",
+      "bytes": 91915
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-09_07_45PM.pdf",
+      "bytes": 96738
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-09_09_45PM.pdf",
+      "bytes": 97760
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-10_06_45PM.pdf",
+      "bytes": 99348
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-10_07_15PM.pdf",
+      "bytes": 99491
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-10_07_45PM.pdf",
+      "bytes": 99491
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-10_08_45PM.pdf",
+      "bytes": 99623
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-10_09_15PM.pdf",
+      "bytes": 99530
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-10_09_45PM.pdf",
+      "bytes": 99526
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-10_10_15PM.pdf",
+      "bytes": 99351
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-12_05_45PM.pdf",
+      "bytes": 103841
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-04-12_08_15PM.pdf",
+      "bytes": 104041
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-20_02_45PM.pdf",
+      "bytes": 86694
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-20_06_45PM.pdf",
+      "bytes": 92788
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-20_09_45PM.pdf",
+      "bytes": 97129
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-21_06_45PM.pdf",
+      "bytes": 96930
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-21_07_15PM.pdf",
+      "bytes": 97087
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-21_07_45PM.pdf",
+      "bytes": 97177
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-21_08_15PM.pdf",
+      "bytes": 97240
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-21_09_45PM.pdf",
+      "bytes": 97241
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-21_10_15PM.pdf",
+      "bytes": 96944
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-22_06_45PM.pdf",
+      "bytes": 93378
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-22_09_15PM.pdf",
+      "bytes": 98616
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-23_03_45PM.pdf",
+      "bytes": 98741
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-23_06_45PM.pdf",
+      "bytes": 99730
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-23_07_45PM.pdf",
+      "bytes": 100307
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-23_09_15PM.pdf",
+      "bytes": 100578
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-23_09_45PM.pdf",
+      "bytes": 100947
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-24_05_45PM.pdf",
+      "bytes": 97067
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-24_07_15PM.pdf",
+      "bytes": 99158
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-24_07_45PM.pdf",
+      "bytes": 99153
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-24_08_15PM.pdf",
+      "bytes": 99947
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-24_08_45PM.pdf",
+      "bytes": 99941
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-24_09_45PM.pdf",
+      "bytes": 99870
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-25_04_45PM.pdf",
+      "bytes": 94830
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-25_05_45PM.pdf",
+      "bytes": 97190
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-25_06_45PM.pdf",
+      "bytes": 99475
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-25_07_15PM.pdf",
+      "bytes": 99448
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-25_08_45PM.pdf",
+      "bytes": 99859
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-26_06_45PM.pdf",
+      "bytes": 96654
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-26_07_15PM.pdf",
+      "bytes": 96629
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-26_07_45PM.pdf",
+      "bytes": 96731
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-26_08_15PM.pdf",
+      "bytes": 97638
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-26_08_45PM.pdf",
+      "bytes": 97964
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-26_09_45PM.pdf",
+      "bytes": 97889
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-27_07_15PM.pdf",
+      "bytes": 102715
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-27_07_45PM.pdf",
+      "bytes": 102817
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-27_10_45PM.pdf",
+      "bytes": 103451
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-28_06_45PM.pdf",
+      "bytes": 102815
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-28_07_15PM.pdf",
+      "bytes": 102775
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-28_07_45PM.pdf",
+      "bytes": 102884
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-28_08_45PM.pdf",
+      "bytes": 103133
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-28_09_15PM.pdf",
+      "bytes": 103207
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-28_10_15PM.pdf",
+      "bytes": 103025
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-29_07_45PM.pdf",
+      "bytes": 99255
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-29_09_45PM.pdf",
+      "bytes": 101664
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-30_06_45PM.pdf",
+      "bytes": 103085
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-30_07_15PM.pdf",
+      "bytes": 105402
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-30_07_45PM.pdf",
+      "bytes": 105516
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-30_09_45PM.pdf",
+      "bytes": 105593
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-31_02_45PM.pdf",
+      "bytes": 93830
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-31_05_45PM.pdf",
+      "bytes": 97114
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-31_06_45PM.pdf",
+      "bytes": 98377
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-31_07_45PM.pdf",
+      "bytes": 98439
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-10-31_08_15PM.pdf",
+      "bytes": 99304
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-01_03_15PM.pdf",
+      "bytes": 92860
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-01_04_45PM.pdf",
+      "bytes": 95956
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-01_08_15PM.pdf",
+      "bytes": 103423
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-01_08_45PM.pdf",
+      "bytes": 103673
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-02_06_45PM.pdf",
+      "bytes": 102993
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-02_07_15PM.pdf",
+      "bytes": 103018
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-02_07_45PM.pdf",
+      "bytes": 103105
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-02_08_15PM.pdf",
+      "bytes": 103168
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-02_08_45PM.pdf",
+      "bytes": 103269
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-02_09_45PM.pdf",
+      "bytes": 104325
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_06_45PM.pdf",
+      "bytes": 103236
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_07_15PM.pdf",
+      "bytes": 103540
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_07_45PM.pdf",
+      "bytes": 104882
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_08_15PM.pdf",
+      "bytes": 105086
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_08_45PM.pdf",
+      "bytes": 105076
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_09_15PM.pdf",
+      "bytes": 105148
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_09_45PM.pdf",
+      "bytes": 105140
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-04_10_15PM.pdf",
+      "bytes": 104951
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-05_08_45PM.pdf",
+      "bytes": 99613
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-05_09_45PM.pdf",
+      "bytes": 99545
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-06_06_45PM.pdf",
+      "bytes": 103497
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-06_07_15PM.pdf",
+      "bytes": 104576
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-06_07_45PM.pdf",
+      "bytes": 104677
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-06_09_45PM.pdf",
+      "bytes": 104779
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-07_04_45PM.pdf",
+      "bytes": 97633
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-07_07_15PM.pdf",
+      "bytes": 100691
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-07_07_45PM.pdf",
+      "bytes": 100922
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-07_08_15PM.pdf",
+      "bytes": 103198
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-07_08_45PM.pdf",
+      "bytes": 103310
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-07_09_45PM.pdf",
+      "bytes": 103236
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-08_03_15PM.pdf",
+      "bytes": 93814
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-08_05_45PM.pdf",
+      "bytes": 101613
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-08_06_45PM.pdf",
+      "bytes": 102355
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-08_07_15PM.pdf",
+      "bytes": 103199
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-08_07_45PM.pdf",
+      "bytes": 103303
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-08_08_45PM.pdf",
+      "bytes": 103758
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-09_06_45PM.pdf",
+      "bytes": 100072
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-09_07_15PM.pdf",
+      "bytes": 102338
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-09_07_45PM.pdf",
+      "bytes": 105230
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-09_08_15PM.pdf",
+      "bytes": 105280
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-09_08_45PM.pdf",
+      "bytes": 105383
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-09_09_45PM.pdf",
+      "bytes": 105141
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-10_07_15PM.pdf",
+      "bytes": 100611
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-10_07_45PM.pdf",
+      "bytes": 100707
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-10_08_45PM.pdf",
+      "bytes": 102029
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-10_09_45PM.pdf",
+      "bytes": 101962
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-10_10_45PM.pdf",
+      "bytes": 101775
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-11_06_45PM.pdf",
+      "bytes": 102173
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-11_07_45PM.pdf",
+      "bytes": 102925
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-11_08_45PM.pdf",
+      "bytes": 103076
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-11_09_15PM.pdf",
+      "bytes": 102896
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-11_09_45PM.pdf",
+      "bytes": 103008
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-12_06_45PM.pdf",
+      "bytes": 100263
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-12_07_45PM.pdf",
+      "bytes": 102109
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-12_08_45PM.pdf",
+      "bytes": 103879
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-13_06_45PM.pdf",
+      "bytes": 102381
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-13_07_45PM.pdf",
+      "bytes": 102462
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-13_08_15PM.pdf",
+      "bytes": 102513
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-13_09_15PM.pdf",
+      "bytes": 102404
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-13_09_45PM.pdf",
+      "bytes": 102504
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-13_10_15PM.pdf",
+      "bytes": 102205
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-14_06_45PM.pdf",
+      "bytes": 100245
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-14_07_15PM.pdf",
+      "bytes": 103266
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-14_07_45PM.pdf",
+      "bytes": 103880
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_03_45PM.pdf",
+      "bytes": 100410
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_04_15PM.pdf",
+      "bytes": 101653
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_04_45PM.pdf",
+      "bytes": 104484
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_05_45PM.pdf",
+      "bytes": 105945
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_06_45PM.pdf",
+      "bytes": 108402
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_07_45PM.pdf",
+      "bytes": 108938
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_08_45PM.pdf",
+      "bytes": 109215
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-15_12_45PM.pdf",
+      "bytes": 98546
     },
     {
       "path": "data/raw/injury_reports/Injury-Report_2026-11-16_06_45PM.pdf",
@@ -200,8 +2630,1792 @@
       "bytes": 102529
     },
     {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-23_06_45PM.pdf",
+      "bytes": 102990
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-23_07_15PM.pdf",
+      "bytes": 102839
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-23_07_45PM.pdf",
+      "bytes": 102944
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-23_08_15PM.pdf",
+      "bytes": 102994
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-23_09_45PM.pdf",
+      "bytes": 103082
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-24_06_45PM.pdf",
+      "bytes": 96784
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-24_07_45PM.pdf",
+      "bytes": 96868
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-24_09_45PM.pdf",
+      "bytes": 99116
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-25_04_45PM.pdf",
+      "bytes": 93839
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-25_06_45PM.pdf",
+      "bytes": 93829
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-25_07_15PM.pdf",
+      "bytes": 93982
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-25_07_45PM.pdf",
+      "bytes": 94084
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-25_08_15PM.pdf",
+      "bytes": 94151
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-25_09_45PM.pdf",
+      "bytes": 94158
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-27_06_45PM.pdf",
+      "bytes": 107752
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-27_07_15PM.pdf",
+      "bytes": 107791
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-27_07_45PM.pdf",
+      "bytes": 107890
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-27_08_15PM.pdf",
+      "bytes": 108166
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-27_08_45PM.pdf",
+      "bytes": 108287
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-27_09_15PM.pdf",
+      "bytes": 108117
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-28_04_45PM.pdf",
+      "bytes": 99094
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-28_05_45PM.pdf",
+      "bytes": 100394
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-28_07_45PM.pdf",
+      "bytes": 103606
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-28_08_15PM.pdf",
+      "bytes": 108722
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-29_03_15PM.pdf",
+      "bytes": 102121
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-29_03_45PM.pdf",
+      "bytes": 102220
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-29_04_45PM.pdf",
+      "bytes": 102485
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-29_05_45PM.pdf",
+      "bytes": 106336
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-29_08_15PM.pdf",
+      "bytes": 106451
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-29_08_45PM.pdf",
+      "bytes": 106554
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-30_06_45PM.pdf",
+      "bytes": 105345
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-30_07_15PM.pdf",
+      "bytes": 107433
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-30_07_45PM.pdf",
+      "bytes": 107540
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-11-30_09_45PM.pdf",
+      "bytes": 108357
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-01_06_45PM.pdf",
+      "bytes": 108341
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-01_07_15PM.pdf",
+      "bytes": 108325
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-01_07_45PM.pdf",
+      "bytes": 108992
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-01_08_15PM.pdf",
+      "bytes": 109402
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-01_08_45PM.pdf",
+      "bytes": 109497
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-01_09_45PM.pdf",
+      "bytes": 109429
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-01_10_45PM.pdf",
+      "bytes": 109229
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-02_06_45PM.pdf",
+      "bytes": 104074
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-02_07_15PM.pdf",
+      "bytes": 104193
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-02_07_45PM.pdf",
+      "bytes": 104430
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-02_08_45PM.pdf",
+      "bytes": 106021
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-02_10_15PM.pdf",
+      "bytes": 105645
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-03_07_15PM.pdf",
+      "bytes": 87802
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-03_07_45PM.pdf",
+      "bytes": 87909
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-03_09_45PM.pdf",
+      "bytes": 87999
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-04_06_45PM.pdf",
+      "bytes": 83677
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-04_09_15PM.pdf",
+      "bytes": 86211
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-05_07_15PM.pdf",
+      "bytes": 95244
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-05_09_45PM.pdf",
+      "bytes": 95449
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-06_03_15PM.pdf",
+      "bytes": 94197
+    },
+    {
+      "path": "data/raw/injury_reports/Injury-Report_2026-12-06_04_45PM.pdf",
+      "bytes": 97045
+    },
+    {
       "path": "data/raw/player_reference.py",
       "bytes": 374253
+    },
+    {
+      "path": "data/raw/schedules/2025-10-21.json",
+      "bytes": 32789
+    },
+    {
+      "path": "data/raw/schedules/2025-10-22.json",
+      "bytes": 167701
+    },
+    {
+      "path": "data/raw/schedules/2025-10-23.json",
+      "bytes": 33276
+    },
+    {
+      "path": "data/raw/schedules/2025-10-24.json",
+      "bytes": 166375
+    },
+    {
+      "path": "data/raw/schedules/2025-10-25.json",
+      "bytes": 72638
+    },
+    {
+      "path": "data/raw/schedules/2025-10-26.json",
+      "bytes": 126984
+    },
+    {
+      "path": "data/raw/schedules/2025-10-27.json",
+      "bytes": 155138
+    },
+    {
+      "path": "data/raw/schedules/2025-10-28.json",
+      "bytes": 72936
+    },
+    {
+      "path": "data/raw/schedules/2025-10-29.json",
+      "bytes": 140900
+    },
+    {
+      "path": "data/raw/schedules/2025-10-30.json",
+      "bytes": 59366
+    },
+    {
+      "path": "data/raw/schedules/2025-10-31.json",
+      "bytes": 114584
+    },
+    {
+      "path": "data/raw/schedules/2025-11-01.json",
+      "bytes": 86016
+    },
+    {
+      "path": "data/raw/schedules/2025-11-02.json",
+      "bytes": 113876
+    },
+    {
+      "path": "data/raw/schedules/2025-11-03.json",
+      "bytes": 127105
+    },
+    {
+      "path": "data/raw/schedules/2025-11-04.json",
+      "bytes": 86510
+    },
+    {
+      "path": "data/raw/schedules/2025-11-05.json",
+      "bytes": 154681
+    },
+    {
+      "path": "data/raw/schedules/2025-11-06.json",
+      "bytes": 19132
+    },
+    {
+      "path": "data/raw/schedules/2025-11-07.json",
+      "bytes": 153785
+    },
+    {
+      "path": "data/raw/schedules/2025-11-08.json",
+      "bytes": 113879
+    },
+    {
+      "path": "data/raw/schedules/2025-11-09.json",
+      "bytes": 100066
+    },
+    {
+      "path": "data/raw/schedules/2025-11-10.json",
+      "bytes": 127611
+    },
+    {
+      "path": "data/raw/schedules/2025-11-11.json",
+      "bytes": 87297
+    },
+    {
+      "path": "data/raw/schedules/2025-11-12.json",
+      "bytes": 168141
+    },
+    {
+      "path": "data/raw/schedules/2025-11-13.json",
+      "bytes": 46643
+    },
+    {
+      "path": "data/raw/schedules/2025-11-14.json",
+      "bytes": 128039
+    },
+    {
+      "path": "data/raw/schedules/2025-11-15.json",
+      "bytes": 73936
+    },
+    {
+      "path": "data/raw/schedules/2025-11-16.json",
+      "bytes": 114196
+    },
+    {
+      "path": "data/raw/schedules/2025-11-17.json",
+      "bytes": 113163
+    },
+    {
+      "path": "data/raw/schedules/2025-11-18.json",
+      "bytes": 86929
+    },
+    {
+      "path": "data/raw/schedules/2025-11-19.json",
+      "bytes": 127124
+    },
+    {
+      "path": "data/raw/schedules/2025-11-20.json",
+      "bytes": 59425
+    },
+    {
+      "path": "data/raw/schedules/2025-11-21.json",
+      "bytes": 127336
+    },
+    {
+      "path": "data/raw/schedules/2025-11-22.json",
+      "bytes": 100175
+    },
+    {
+      "path": "data/raw/schedules/2025-11-23.json",
+      "bytes": 113250
+    },
+    {
+      "path": "data/raw/schedules/2025-11-24.json",
+      "bytes": 141050
+    },
+    {
+      "path": "data/raw/schedules/2025-11-25.json",
+      "bytes": 46059
+    },
+    {
+      "path": "data/raw/schedules/2025-11-26.json",
+      "bytes": 128217
+    },
+    {
+      "path": "data/raw/schedules/2025-11-27.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2025-11-28.json",
+      "bytes": 155360
+    },
+    {
+      "path": "data/raw/schedules/2025-11-29.json",
+      "bytes": 113570
+    },
+    {
+      "path": "data/raw/schedules/2025-11-30.json",
+      "bytes": 114415
+    },
+    {
+      "path": "data/raw/schedules/2025-12-01.json",
+      "bytes": 126096
+    },
+    {
+      "path": "data/raw/schedules/2025-12-02.json",
+      "bytes": 87075
+    },
+    {
+      "path": "data/raw/schedules/2025-12-03.json",
+      "bytes": 126623
+    },
+    {
+      "path": "data/raw/schedules/2025-12-04.json",
+      "bytes": 73293
+    },
+    {
+      "path": "data/raw/schedules/2025-12-05.json",
+      "bytes": 166570
+    },
+    {
+      "path": "data/raw/schedules/2025-12-06.json",
+      "bytes": 99818
+    },
+    {
+      "path": "data/raw/schedules/2025-12-07.json",
+      "bytes": 100021
+    },
+    {
+      "path": "data/raw/schedules/2025-12-08.json",
+      "bytes": 46135
+    },
+    {
+      "path": "data/raw/schedules/2025-12-09.json",
+      "bytes": 32388
+    },
+    {
+      "path": "data/raw/schedules/2025-12-10.json",
+      "bytes": 33112
+    },
+    {
+      "path": "data/raw/schedules/2025-12-11.json",
+      "bytes": 59084
+    },
+    {
+      "path": "data/raw/schedules/2025-12-12.json",
+      "bytes": 99537
+    },
+    {
+      "path": "data/raw/schedules/2025-12-13.json",
+      "bytes": 33025
+    },
+    {
+      "path": "data/raw/schedules/2025-12-14.json",
+      "bytes": 112696
+    },
+    {
+      "path": "data/raw/schedules/2025-12-15.json",
+      "bytes": 73019
+    },
+    {
+      "path": "data/raw/schedules/2025-12-16.json",
+      "bytes": 18941
+    },
+    {
+      "path": "data/raw/schedules/2025-12-17.json",
+      "bytes": 32587
+    },
+    {
+      "path": "data/raw/schedules/2025-12-18.json",
+      "bytes": 168375
+    },
+    {
+      "path": "data/raw/schedules/2025-12-19.json",
+      "bytes": 73200
+    },
+    {
+      "path": "data/raw/schedules/2025-12-20.json",
+      "bytes": 140901
+    },
+    {
+      "path": "data/raw/schedules/2025-12-21.json",
+      "bytes": 86209
+    },
+    {
+      "path": "data/raw/schedules/2025-12-22.json",
+      "bytes": 100290
+    },
+    {
+      "path": "data/raw/schedules/2025-12-23.json",
+      "bytes": 194711
+    },
+    {
+      "path": "data/raw/schedules/2025-12-24.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2025-12-25.json",
+      "bytes": 76434
+    },
+    {
+      "path": "data/raw/schedules/2025-12-26.json",
+      "bytes": 126472
+    },
+    {
+      "path": "data/raw/schedules/2025-12-27.json",
+      "bytes": 127882
+    },
+    {
+      "path": "data/raw/schedules/2025-12-28.json",
+      "bytes": 86296
+    },
+    {
+      "path": "data/raw/schedules/2025-12-29.json",
+      "bytes": 153802
+    },
+    {
+      "path": "data/raw/schedules/2025-12-30.json",
+      "bytes": 59836
+    },
+    {
+      "path": "data/raw/schedules/2025-12-31.json",
+      "bytes": 128174
+    },
+    {
+      "path": "data/raw/schedules/2026-01-01.json",
+      "bytes": 73028
+    },
+    {
+      "path": "data/raw/schedules/2026-01-02.json",
+      "bytes": 141484
+    },
+    {
+      "path": "data/raw/schedules/2026-01-03.json",
+      "bytes": 114776
+    },
+    {
+      "path": "data/raw/schedules/2026-01-04.json",
+      "bytes": 114476
+    },
+    {
+      "path": "data/raw/schedules/2026-01-05.json",
+      "bytes": 112931
+    },
+    {
+      "path": "data/raw/schedules/2026-01-06.json",
+      "bytes": 86861
+    },
+    {
+      "path": "data/raw/schedules/2026-01-07.json",
+      "bytes": 168271
+    },
+    {
+      "path": "data/raw/schedules/2026-01-08.json",
+      "bytes": 51842
+    },
+    {
+      "path": "data/raw/schedules/2026-01-09.json",
+      "bytes": 141022
+    },
+    {
+      "path": "data/raw/schedules/2026-01-10.json",
+      "bytes": 86023
+    },
+    {
+      "path": "data/raw/schedules/2026-01-11.json",
+      "bytes": 141290
+    },
+    {
+      "path": "data/raw/schedules/2026-01-12.json",
+      "bytes": 86576
+    },
+    {
+      "path": "data/raw/schedules/2026-01-13.json",
+      "bytes": 100958
+    },
+    {
+      "path": "data/raw/schedules/2026-01-14.json",
+      "bytes": 100205
+    },
+    {
+      "path": "data/raw/schedules/2026-01-15.json",
+      "bytes": 127535
+    },
+    {
+      "path": "data/raw/schedules/2026-01-16.json",
+      "bytes": 86739
+    },
+    {
+      "path": "data/raw/schedules/2026-01-17.json",
+      "bytes": 128108
+    },
+    {
+      "path": "data/raw/schedules/2026-01-18.json",
+      "bytes": 86311
+    },
+    {
+      "path": "data/raw/schedules/2026-01-19.json",
+      "bytes": 127410
+    },
+    {
+      "path": "data/raw/schedules/2026-01-20.json",
+      "bytes": 100137
+    },
+    {
+      "path": "data/raw/schedules/2026-01-21.json",
+      "bytes": 100479
+    },
+    {
+      "path": "data/raw/schedules/2026-01-22.json",
+      "bytes": 113220
+    },
+    {
+      "path": "data/raw/schedules/2026-01-23.json",
+      "bytes": 114447
+    },
+    {
+      "path": "data/raw/schedules/2026-01-24.json",
+      "bytes": 91924
+    },
+    {
+      "path": "data/raw/schedules/2026-01-25.json",
+      "bytes": 97923
+    },
+    {
+      "path": "data/raw/schedules/2026-01-26.json",
+      "bytes": 99442
+    },
+    {
+      "path": "data/raw/schedules/2026-01-27.json",
+      "bytes": 100114
+    },
+    {
+      "path": "data/raw/schedules/2026-01-28.json",
+      "bytes": 126505
+    },
+    {
+      "path": "data/raw/schedules/2026-01-29.json",
+      "bytes": 113264
+    },
+    {
+      "path": "data/raw/schedules/2026-01-30.json",
+      "bytes": 127216
+    },
+    {
+      "path": "data/raw/schedules/2026-01-31.json",
+      "bytes": 86144
+    },
+    {
+      "path": "data/raw/schedules/2026-02-01.json",
+      "bytes": 140136
+    },
+    {
+      "path": "data/raw/schedules/2026-02-02.json",
+      "bytes": 59632
+    },
+    {
+      "path": "data/raw/schedules/2026-02-03.json",
+      "bytes": 140907
+    },
+    {
+      "path": "data/raw/schedules/2026-02-04.json",
+      "bytes": 101549
+    },
+    {
+      "path": "data/raw/schedules/2026-02-05.json",
+      "bytes": 113769
+    },
+    {
+      "path": "data/raw/schedules/2026-02-06.json",
+      "bytes": 86129
+    },
+    {
+      "path": "data/raw/schedules/2026-02-07.json",
+      "bytes": 140458
+    },
+    {
+      "path": "data/raw/schedules/2026-02-08.json",
+      "bytes": 59261
+    },
+    {
+      "path": "data/raw/schedules/2026-02-09.json",
+      "bytes": 139935
+    },
+    {
+      "path": "data/raw/schedules/2026-02-10.json",
+      "bytes": 60214
+    },
+    {
+      "path": "data/raw/schedules/2026-02-11.json",
+      "bytes": 195084
+    },
+    {
+      "path": "data/raw/schedules/2026-02-12.json",
+      "bytes": 46041
+    },
+    {
+      "path": "data/raw/schedules/2026-02-13.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-02-14.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-02-15.json",
+      "bytes": 45056
+    },
+    {
+      "path": "data/raw/schedules/2026-02-16.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-02-17.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-02-18.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-02-19.json",
+      "bytes": 139791
+    },
+    {
+      "path": "data/raw/schedules/2026-02-20.json",
+      "bytes": 127427
+    },
+    {
+      "path": "data/raw/schedules/2026-02-21.json",
+      "bytes": 86603
+    },
+    {
+      "path": "data/raw/schedules/2026-02-22.json",
+      "bytes": 154486
+    },
+    {
+      "path": "data/raw/schedules/2026-02-23.json",
+      "bytes": 45709
+    },
+    {
+      "path": "data/raw/schedules/2026-02-24.json",
+      "bytes": 154569
+    },
+    {
+      "path": "data/raw/schedules/2026-02-25.json",
+      "bytes": 86496
+    },
+    {
+      "path": "data/raw/schedules/2026-02-26.json",
+      "bytes": 140454
+    },
+    {
+      "path": "data/raw/schedules/2026-02-27.json",
+      "bytes": 74271
+    },
+    {
+      "path": "data/raw/schedules/2026-02-28.json",
+      "bytes": 73091
+    },
+    {
+      "path": "data/raw/schedules/2026-03-01.json",
+      "bytes": 155855
+    },
+    {
+      "path": "data/raw/schedules/2026-03-02.json",
+      "bytes": 59865
+    },
+    {
+      "path": "data/raw/schedules/2026-03-03.json",
+      "bytes": 141338
+    },
+    {
+      "path": "data/raw/schedules/2026-03-04.json",
+      "bytes": 87156
+    },
+    {
+      "path": "data/raw/schedules/2026-03-05.json",
+      "bytes": 127046
+    },
+    {
+      "path": "data/raw/schedules/2026-03-06.json",
+      "bytes": 100401
+    },
+    {
+      "path": "data/raw/schedules/2026-03-07.json",
+      "bytes": 86780
+    },
+    {
+      "path": "data/raw/schedules/2026-03-08.json",
+      "bytes": 140345
+    },
+    {
+      "path": "data/raw/schedules/2026-03-09.json",
+      "bytes": 73704
+    },
+    {
+      "path": "data/raw/schedules/2026-03-10.json",
+      "bytes": 154409
+    },
+    {
+      "path": "data/raw/schedules/2026-03-11.json",
+      "bytes": 86767
+    },
+    {
+      "path": "data/raw/schedules/2026-03-12.json",
+      "bytes": 127461
+    },
+    {
+      "path": "data/raw/schedules/2026-03-13.json",
+      "bytes": 113768
+    },
+    {
+      "path": "data/raw/schedules/2026-03-14.json",
+      "bytes": 100356
+    },
+    {
+      "path": "data/raw/schedules/2026-03-15.json",
+      "bytes": 100008
+    },
+    {
+      "path": "data/raw/schedules/2026-03-16.json",
+      "bytes": 114669
+    },
+    {
+      "path": "data/raw/schedules/2026-03-17.json",
+      "bytes": 113841
+    },
+    {
+      "path": "data/raw/schedules/2026-03-18.json",
+      "bytes": 127606
+    },
+    {
+      "path": "data/raw/schedules/2026-03-19.json",
+      "bytes": 113376
+    },
+    {
+      "path": "data/raw/schedules/2026-03-20.json",
+      "bytes": 86351
+    },
+    {
+      "path": "data/raw/schedules/2026-03-21.json",
+      "bytes": 141002
+    },
+    {
+      "path": "data/raw/schedules/2026-03-22.json",
+      "bytes": 73171
+    },
+    {
+      "path": "data/raw/schedules/2026-03-23.json",
+      "bytes": 140682
+    },
+    {
+      "path": "data/raw/schedules/2026-03-24.json",
+      "bytes": 59592
+    },
+    {
+      "path": "data/raw/schedules/2026-03-25.json",
+      "bytes": 168228
+    },
+    {
+      "path": "data/raw/schedules/2026-03-26.json",
+      "bytes": 46135
+    },
+    {
+      "path": "data/raw/schedules/2026-03-27.json",
+      "bytes": 141067
+    },
+    {
+      "path": "data/raw/schedules/2026-03-28.json",
+      "bytes": 86827
+    },
+    {
+      "path": "data/raw/schedules/2026-03-29.json",
+      "bytes": 126508
+    },
+    {
+      "path": "data/raw/schedules/2026-03-30.json",
+      "bytes": 113744
+    },
+    {
+      "path": "data/raw/schedules/2026-03-31.json",
+      "bytes": 100080
+    },
+    {
+      "path": "data/raw/schedules/2026-04-01.json",
+      "bytes": 126793
+    },
+    {
+      "path": "data/raw/schedules/2026-04-02.json",
+      "bytes": 87528
+    },
+    {
+      "path": "data/raw/schedules/2026-04-03.json",
+      "bytes": 126937
+    },
+    {
+      "path": "data/raw/schedules/2026-04-04.json",
+      "bytes": 45937
+    },
+    {
+      "path": "data/raw/schedules/2026-04-05.json",
+      "bytes": 153282
+    },
+    {
+      "path": "data/raw/schedules/2026-04-06.json",
+      "bytes": 73962
+    },
+    {
+      "path": "data/raw/schedules/2026-04-07.json",
+      "bytes": 140949
+    },
+    {
+      "path": "data/raw/schedules/2026-04-08.json",
+      "bytes": 100950
+    },
+    {
+      "path": "data/raw/schedules/2026-04-09.json",
+      "bytes": 85989
+    },
+    {
+      "path": "data/raw/schedules/2026-04-10.json",
+      "bytes": 207918
+    },
+    {
+      "path": "data/raw/schedules/2026-04-11.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-04-12.json",
+      "bytes": 210244
+    },
+    {
+      "path": "data/raw/schedules/2026-04-13.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-04-14.json",
+      "bytes": 32342
+    },
+    {
+      "path": "data/raw/schedules/2026-04-15.json",
+      "bytes": 32012
+    },
+    {
+      "path": "data/raw/schedules/2026-04-16.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-04-17.json",
+      "bytes": 32167
+    },
+    {
+      "path": "data/raw/schedules/2026-04-18.json",
+      "bytes": 61100
+    },
+    {
+      "path": "data/raw/schedules/2026-04-19.json",
+      "bytes": 61390
+    },
+    {
+      "path": "data/raw/schedules/2026-04-20.json",
+      "bytes": 47527
+    },
+    {
+      "path": "data/raw/schedules/2026-04-21.json",
+      "bytes": 47272
+    },
+    {
+      "path": "data/raw/schedules/2026-04-22.json",
+      "bytes": 33414
+    },
+    {
+      "path": "data/raw/schedules/2026-04-23.json",
+      "bytes": 47068
+    },
+    {
+      "path": "data/raw/schedules/2026-04-24.json",
+      "bytes": 47172
+    },
+    {
+      "path": "data/raw/schedules/2026-04-25.json",
+      "bytes": 61822
+    },
+    {
+      "path": "data/raw/schedules/2026-04-26.json",
+      "bytes": 61447
+    },
+    {
+      "path": "data/raw/schedules/2026-04-27.json",
+      "bytes": 47509
+    },
+    {
+      "path": "data/raw/schedules/2026-04-28.json",
+      "bytes": 47113
+    },
+    {
+      "path": "data/raw/schedules/2026-04-29.json",
+      "bytes": 47271
+    },
+    {
+      "path": "data/raw/schedules/2026-04-30.json",
+      "bytes": 47293
+    },
+    {
+      "path": "data/raw/schedules/2026-05-01.json",
+      "bytes": 47320
+    },
+    {
+      "path": "data/raw/schedules/2026-05-02.json",
+      "bytes": 19315
+    },
+    {
+      "path": "data/raw/schedules/2026-05-03.json",
+      "bytes": 33607
+    },
+    {
+      "path": "data/raw/schedules/2026-05-04.json",
+      "bytes": 33513
+    },
+    {
+      "path": "data/raw/schedules/2026-05-05.json",
+      "bytes": 33372
+    },
+    {
+      "path": "data/raw/schedules/2026-05-06.json",
+      "bytes": 33487
+    },
+    {
+      "path": "data/raw/schedules/2026-05-07.json",
+      "bytes": 33180
+    },
+    {
+      "path": "data/raw/schedules/2026-05-08.json",
+      "bytes": 33322
+    },
+    {
+      "path": "data/raw/schedules/2026-05-09.json",
+      "bytes": 33771
+    },
+    {
+      "path": "data/raw/schedules/2026-05-10.json",
+      "bytes": 33565
+    },
+    {
+      "path": "data/raw/schedules/2026-05-11.json",
+      "bytes": 33467
+    },
+    {
+      "path": "data/raw/schedules/2026-05-12.json",
+      "bytes": 19592
+    },
+    {
+      "path": "data/raw/schedules/2026-05-13.json",
+      "bytes": 19827
+    },
+    {
+      "path": "data/raw/schedules/2026-05-14.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-05-15.json",
+      "bytes": 33343
+    },
+    {
+      "path": "data/raw/schedules/2026-05-16.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-05-17.json",
+      "bytes": 19253
+    },
+    {
+      "path": "data/raw/schedules/2026-05-18.json",
+      "bytes": 19947
+    },
+    {
+      "path": "data/raw/schedules/2026-05-19.json",
+      "bytes": 19740
+    },
+    {
+      "path": "data/raw/schedules/2026-05-20.json",
+      "bytes": 19683
+    },
+    {
+      "path": "data/raw/schedules/2026-05-21.json",
+      "bytes": 19521
+    },
+    {
+      "path": "data/raw/schedules/2026-05-22.json",
+      "bytes": 19825
+    },
+    {
+      "path": "data/raw/schedules/2026-05-23.json",
+      "bytes": 19549
+    },
+    {
+      "path": "data/raw/schedules/2026-05-24.json",
+      "bytes": 19806
+    },
+    {
+      "path": "data/raw/schedules/2026-05-25.json",
+      "bytes": 19593
+    },
+    {
+      "path": "data/raw/schedules/2026-05-26.json",
+      "bytes": 19805
+    },
+    {
+      "path": "data/raw/schedules/2026-05-27.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-05-28.json",
+      "bytes": 19423
+    },
+    {
+      "path": "data/raw/schedules/2026-05-29.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-05-30.json",
+      "bytes": 19584
+    },
+    {
+      "path": "data/raw/schedules/2026-05-31.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-01.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-02.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-03.json",
+      "bytes": 19486
+    },
+    {
+      "path": "data/raw/schedules/2026-06-04.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-05.json",
+      "bytes": 19512
+    },
+    {
+      "path": "data/raw/schedules/2026-06-06.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-07.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-08.json",
+      "bytes": 19539
+    },
+    {
+      "path": "data/raw/schedules/2026-06-09.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-10.json",
+      "bytes": 19554
+    },
+    {
+      "path": "data/raw/schedules/2026-06-11.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-12.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-13.json",
+      "bytes": 19669
+    },
+    {
+      "path": "data/raw/schedules/2026-06-14.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-15.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-16.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-17.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-18.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-19.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-20.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-21.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-22.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-23.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-24.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-25.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-26.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-27.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-28.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-29.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-06-30.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-01.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-02.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-03.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-04.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-05.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-06.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-07.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-08.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-09.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-10.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-11.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-12.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-13.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-14.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-15.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-16.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-17.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-18.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-19.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-20.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-21.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-22.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-23.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-24.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-25.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-26.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-27.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-28.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-29.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-30.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-07-31.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-01.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-02.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-03.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-04.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-05.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-06.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-07.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-08.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-09.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-10.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-11.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-12.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-13.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-14.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-15.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-16.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-17.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-18.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-19.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-20.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-21.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-22.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-23.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-24.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-25.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-26.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-27.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-28.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-29.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-30.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-08-31.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-01.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-02.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-03.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-04.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-05.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-06.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-07.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-08.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-09.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-10.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-11.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-12.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-13.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-14.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-15.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-16.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-17.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-18.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-19.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-20.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-21.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-22.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-23.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-24.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-25.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-26.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-27.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-28.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-29.json",
+      "bytes": 5489
+    },
+    {
+      "path": "data/raw/schedules/2026-09-30.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-10-01.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-10-02.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-10-03.json",
+      "bytes": 17375
+    },
+    {
+      "path": "data/raw/schedules/2026-10-04.json",
+      "bytes": 40391
+    },
+    {
+      "path": "data/raw/schedules/2026-10-05.json",
+      "bytes": 95184
+    },
+    {
+      "path": "data/raw/schedules/2026-10-06.json",
+      "bytes": 77455
+    },
+    {
+      "path": "data/raw/schedules/2026-10-07.json",
+      "bytes": 95254
+    },
+    {
+      "path": "data/raw/schedules/2026-10-08.json",
+      "bytes": 113062
+    },
+    {
+      "path": "data/raw/schedules/2026-10-09.json",
+      "bytes": 40625
+    },
+    {
+      "path": "data/raw/schedules/2026-10-10.json",
+      "bytes": 115175
+    },
+    {
+      "path": "data/raw/schedules/2026-10-11.json",
+      "bytes": 76774
+    },
+    {
+      "path": "data/raw/schedules/2026-10-12.json",
+      "bytes": 94742
+    },
+    {
+      "path": "data/raw/schedules/2026-10-13.json",
+      "bytes": 95348
+    },
+    {
+      "path": "data/raw/schedules/2026-10-14.json",
+      "bytes": 130920
+    },
+    {
+      "path": "data/raw/schedules/2026-10-15.json",
+      "bytes": 40620
+    },
+    {
+      "path": "data/raw/schedules/2026-10-16.json",
+      "bytes": 216504
+    },
+    {
+      "path": "data/raw/schedules/2026-10-17.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-10-18.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-10-19.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-10-20.json",
+      "bytes": 74890
+    },
+    {
+      "path": "data/raw/schedules/2026-10-21.json",
+      "bytes": 262344
+    },
+    {
+      "path": "data/raw/schedules/2026-10-22.json",
+      "bytes": 51908
+    },
+    {
+      "path": "data/raw/schedules/2026-10-23.json",
+      "bytes": 284660
+    },
+    {
+      "path": "data/raw/schedules/2026-10-24.json",
+      "bytes": 196643
+    },
+    {
+      "path": "data/raw/schedules/2026-10-25.json",
+      "bytes": 167969
+    },
+    {
+      "path": "data/raw/schedules/2026-10-26.json",
+      "bytes": 214832
+    },
+    {
+      "path": "data/raw/schedules/2026-10-27.json",
+      "bytes": 98142
+    },
+    {
+      "path": "data/raw/schedules/2026-10-28.json",
+      "bytes": 285569
+    },
+    {
+      "path": "data/raw/schedules/2026-10-29.json",
+      "bytes": 74891
+    },
+    {
+      "path": "data/raw/schedules/2026-10-30.json",
+      "bytes": 238013
+    },
+    {
+      "path": "data/raw/schedules/2026-10-31.json",
+      "bytes": 168747
+    },
+    {
+      "path": "data/raw/schedules/2026-11-01.json",
+      "bytes": 97808
+    },
+    {
+      "path": "data/raw/schedules/2026-11-02.json",
+      "bytes": 359259
+    },
+    {
+      "path": "data/raw/schedules/2026-11-03.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-11-04.json",
+      "bytes": 331355
+    },
+    {
+      "path": "data/raw/schedules/2026-11-05.json",
+      "bytes": 51410
+    },
+    {
+      "path": "data/raw/schedules/2026-11-06.json",
+      "bytes": 215718
+    },
+    {
+      "path": "data/raw/schedules/2026-11-07.json",
+      "bytes": 168649
+    },
+    {
+      "path": "data/raw/schedules/2026-11-08.json",
+      "bytes": 167825
+    },
+    {
+      "path": "data/raw/schedules/2026-11-09.json",
+      "bytes": 191660
+    },
+    {
+      "path": "data/raw/schedules/2026-11-10.json",
+      "bytes": 139456
+    },
+    {
+      "path": "data/raw/schedules/2026-11-11.json",
+      "bytes": 238696
+    },
+    {
+      "path": "data/raw/schedules/2026-11-12.json",
+      "bytes": 98290
+    },
+    {
+      "path": "data/raw/schedules/2026-11-13.json",
+      "bytes": 215519
+    },
+    {
+      "path": "data/raw/schedules/2026-11-14.json",
+      "bytes": 121086
+    },
+    {
+      "path": "data/raw/schedules/2026-11-15.json",
+      "bytes": 208739
     },
     {
       "path": "data/raw/schedules/2026-11-16.json",
@@ -230,6 +4444,62 @@
     {
       "path": "data/raw/schedules/2026-11-22.json",
       "bytes": 167194
+    },
+    {
+      "path": "data/raw/schedules/2026-11-23.json",
+      "bytes": 239123
+    },
+    {
+      "path": "data/raw/schedules/2026-11-24.json",
+      "bytes": 74464
+    },
+    {
+      "path": "data/raw/schedules/2026-11-25.json",
+      "bytes": 220355
+    },
+    {
+      "path": "data/raw/schedules/2026-11-26.json",
+      "bytes": 4449
+    },
+    {
+      "path": "data/raw/schedules/2026-11-27.json",
+      "bytes": 261737
+    },
+    {
+      "path": "data/raw/schedules/2026-11-28.json",
+      "bytes": 121230
+    },
+    {
+      "path": "data/raw/schedules/2026-11-29.json",
+      "bytes": 237501
+    },
+    {
+      "path": "data/raw/schedules/2026-11-30.json",
+      "bytes": 167821
+    },
+    {
+      "path": "data/raw/schedules/2026-12-01.json",
+      "bytes": 191533
+    },
+    {
+      "path": "data/raw/schedules/2026-12-02.json",
+      "bytes": 261085
+    },
+    {
+      "path": "data/raw/schedules/2026-12-03.json",
+      "bytes": 74772
+    },
+    {
+      "path": "data/raw/schedules/2026-12-04.json",
+      "bytes": 51255
+    },
+    {
+      "path": "data/raw/schedules/2026-12-05.json",
+      "bytes": 51072
+    },
+    {
+      "path": "data/raw/schedules/2026-12-06.json",
+      "bytes": 135297
     }
   ]
 }
