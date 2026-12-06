@@ -85,3 +85,7 @@ for inspecting the restored database.
 See [`serving/`](serving/) for feature definitions and setup.
 After restoring the base database backup, follow
 [`serving/README.md`](serving/README.md) to create the feature layer.
+
+## Q3: start/sit backtest
+
+The Q3 analysis lives in [`analysis/q3_start_sit_backtest/`](analysis/q3_start_sit_backtest/). It tests whether a data-driven start/sit strategy (recent form, matchup, injury news) outscores starting players by season average, using `serving.player_game_features`. Run `serving/serving_features.sql` first, then the scripts 02–05 from that folder; results (CSVs and figures) are in [`results/`](analysis/q3_start_sit_backtest/results/).

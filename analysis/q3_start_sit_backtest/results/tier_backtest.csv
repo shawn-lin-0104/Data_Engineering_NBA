@@ -1,0 +1,5 @@
+,player_games,decisions_per_run,baseline_right_pct,baseline_avg_pts,baseline_gain,baseline_gain_lo95,baseline_gain_hi95,baseline_pct_differs,baseline_win_when_differs,dd_right_pct,dd_avg_pts,dd_gain,dd_gain_lo95,dd_gain_hi95,dd_pct_differs,dd_win_when_differs
+Q1,9191.0,4555.0,61.99,13.47,0.0,0.0,0.0,0.0,,65.55,14.17,0.71,0.5,0.89,19.94,58.94
+Median,9883.0,4892.0,58.07,19.93,0.0,0.0,0.0,0.0,,60.45,20.49,0.56,0.36,0.77,23.29,55.09
+Q3,6746.0,3328.0,56.85,27.21,0.0,0.0,0.0,0.0,,57.21,27.37,0.16,-0.14,0.45,24.35,50.74
+Original (>=20),14507.0,7212.0,65.85,33.49,0.0,0.0,0.0,0.0,,66.07,33.56,0.06,-0.08,0.22,11.82,50.9
