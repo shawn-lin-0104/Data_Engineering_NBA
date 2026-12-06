@@ -1,4 +1,4 @@
--- Run from the project root: psql "$DATABASE_URL" -f manual_import.sql
+-- Run from dataset/injury_reports/: psql "$DATABASE_URL" -f manual_import.sql
 -- Prefer injury_pipeline.py --load-only for automated schema inspection and compatibility checks.
 \set ON_ERROR_STOP on
 BEGIN;

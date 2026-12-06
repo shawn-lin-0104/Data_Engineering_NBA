@@ -64,7 +64,7 @@ Every script reads the team's combined database. They don't modify it, apart fro
 
 - **Points only:** historical props are priced per market. Points make up about 50% of fantasy scoring and correlate 0.83 with total fantasy points (players with 15+ minutes).
 - **Injury reports** cover only Nov 16–22, 2026, so they're not used as model features. Late injury news is the most likely source of the market's edge.
-- **The quality log in the odds pipeline** (`odds_api/`) was run on all three pulled seasons. `odds_quality_summary.py` recounts the issues for 2025-26 and 2026-27 only, so the report's numbers match the data analysed.
+- **The quality log in the odds pipeline** (`dataset/odds_api/`) was run on all three pulled seasons. `odds_quality_summary.py` recounts the issues for 2025-26 and 2026-27 only, so the report's numbers match the data analysed.
 
 ## Files
 

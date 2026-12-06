@@ -8,7 +8,7 @@
 | 4. Show results: raw vs clean side by side, data types, re-run checks | `04_show_results.sql` | E6 |
 
 > **Warning:** `03_clean.sql` drops and rebuilds the entire `clean` schema (`DROP SCHEMA IF EXISTS clean CASCADE`).
-> Run steps 01–04 only in a fresh database, before the integration steps 05–09 in [`../integration/`](../integration/).
+> Run steps 01–04 only in a fresh database, before the integration steps 05–09 in [`../../integration/`](../../integration/).
 > Never run `03_clean.sql` on the combined database (`nba_project` / `nba_project_zipu`): it would delete
 > the injury and odds tables in `clean` (and the integration views that depend on them).
 
