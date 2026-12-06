@@ -1,0 +1,207 @@
+{
+  "data": {
+    "train_rows": 12481,
+    "validation_rows": 4195,
+    "test_rows": 3197,
+    "test_dates": [
+      "2026-10-20",
+      "2026-11-20"
+    ],
+    "test_over_rate": 0.4773
+  },
+  "chosen": {
+    "model": "gradient_boosting",
+    "edge_threshold": 0.04
+  },
+  "test_probability_quality": {
+    "brier_model": 0.24951,
+    "brier_market": 0.24915,
+    "logloss_model": 0.69216,
+    "logloss_market": 0.69146
+  },
+  "test_all_rows": {
+    "picks": 3197,
+    "starts": 804,
+    "sits": 2393,
+    "hit_rate": 0.4983,
+    "hit_rate_95ci": [
+      0.4809,
+      0.5156
+    ],
+    "breakeven_hit_rate": 0.5346,
+    "roi_per_bet": -0.0691,
+    "units_won": -220.9
+  },
+  "test_chosen_edge": {
+    "picks": 323,
+    "starts": 89,
+    "sits": 234,
+    "hit_rate": 0.517,
+    "hit_rate_95ci": [
+      0.4625,
+      0.5715
+    ],
+    "breakeven_hit_rate": 0.5342,
+    "roi_per_bet": -0.0323,
+    "units_won": -10.4
+  },
+  "test_by_edge": {
+    "0.0": {
+      "picks": 3197,
+      "starts": 804,
+      "sits": 2393,
+      "hit_rate": 0.4983,
+      "hit_rate_95ci": [
+        0.4809,
+        0.5156
+      ],
+      "breakeven_hit_rate": 0.5346,
+      "roi_per_bet": -0.0691,
+      "units_won": -220.9
+    },
+    "0.02": {
+      "picks": 1335,
+      "starts": 236,
+      "sits": 1099,
+      "hit_rate": 0.5101,
+      "hit_rate_95ci": [
+        0.4833,
+        0.5369
+      ],
+      "breakeven_hit_rate": 0.5342,
+      "roi_per_bet": -0.0474,
+      "units_won": -63.2
+    },
+    "0.03": {
+      "picks": 683,
+      "starts": 152,
+      "sits": 531,
+      "hit_rate": 0.5183,
+      "hit_rate_95ci": [
+        0.4808,
+        0.5558
+      ],
+      "breakeven_hit_rate": 0.5345,
+      "roi_per_bet": -0.0323,
+      "units_won": -22.1
+    },
+    "0.04": {
+      "picks": 323,
+      "starts": 89,
+      "sits": 234,
+      "hit_rate": 0.517,
+      "hit_rate_95ci": [
+        0.4625,
+        0.5715
+      ],
+      "breakeven_hit_rate": 0.5342,
+      "roi_per_bet": -0.0323,
+      "units_won": -10.4
+    },
+    "0.05": {
+      "picks": 154,
+      "starts": 47,
+      "sits": 107,
+      "hit_rate": 0.5455,
+      "hit_rate_95ci": [
+        0.4668,
+        0.6241
+      ],
+      "breakeven_hit_rate": 0.5318,
+      "roi_per_bet": 0.0232,
+      "units_won": 3.6
+    },
+    "0.06": {
+      "picks": 61,
+      "starts": 18,
+      "sits": 43,
+      "hit_rate": 0.5574,
+      "hit_rate_95ci": [
+        0.4327,
+        0.682
+      ],
+      "breakeven_hit_rate": 0.5251,
+      "roi_per_bet": 0.0629,
+      "units_won": 3.8
+    },
+    "0.08": {
+      "picks": 10,
+      "starts": 2,
+      "sits": 8,
+      "hit_rate": 0.4,
+      "hit_rate_95ci": [
+        0.0964,
+        0.7036
+      ],
+      "breakeven_hit_rate": 0.5216,
+      "roi_per_bet": -0.2395,
+      "units_won": -2.4
+    }
+  },
+  "test_baselines": {
+    "always_sit_under": {
+      "picks": 3197,
+      "starts": 0,
+      "sits": 3197,
+      "hit_rate": 0.5227,
+      "hit_rate_95ci": [
+        0.5054,
+        0.54
+      ],
+      "breakeven_hit_rate": 0.5338,
+      "roi_per_bet": -0.0217,
+      "units_won": -69.5
+    },
+    "market_favourite_side": {
+      "picks": 3197,
+      "starts": 1551,
+      "sits": 1646,
+      "hit_rate": 0.5267,
+      "hit_rate_95ci": [
+        0.5094,
+        0.5441
+      ],
+      "breakeven_hit_rate": 0.548,
+      "roi_per_bet": -0.0391,
+      "units_won": -125.1
+    },
+    "recent_form_l10_vs_line": {
+      "picks": 3197,
+      "starts": 1636,
+      "sits": 1561,
+      "hit_rate": 0.5008,
+      "hit_rate_95ci": [
+        0.4834,
+        0.5181
+      ],
+      "breakeven_hit_rate": 0.5356,
+      "roi_per_bet": -0.0659,
+      "units_won": -210.8
+    },
+    "season_avg_vs_line": {
+      "picks": 3197,
+      "starts": 1523,
+      "sits": 1674,
+      "hit_rate": 0.4886,
+      "hit_rate_95ci": [
+        0.4713,
+        0.5059
+      ],
+      "breakeven_hit_rate": 0.5353,
+      "roi_per_bet": -0.0884,
+      "units_won": -282.7
+    }
+  },
+  "logistic_top_coefficients": {
+    "min_season": -0.108,
+    "mkt_logit": 0.096,
+    "min_l20": 0.091,
+    "usage_l10": 0.043,
+    "opp_pace": 0.043,
+    "fga_l5": -0.042,
+    "opp_def_rating": 0.04,
+    "min_l5": 0.036,
+    "pts_l20_minus_line": 0.035,
+    "is_home": 0.022
+  }
+}

@@ -1,0 +1,7 @@
+player_name,line,mkt_prob,p_over,edge,recommendation,actual_points
+Jaylin Williams,5.5,0.5258,0.455,-0.0708,SIT (under),3.0
+Herb Jones,7.5,0.5213,0.4673,-0.0541,SIT (under),14.0
+Jalen Johnson,20.5,0.5239,0.4698,-0.0541,SIT (under),26.0
+Quenton Jackson,7.5,0.5238,0.5725,0.0486,START (over),3.0
+Shai Gilgeous-Alexander,32.5,0.4985,0.4506,-0.0478,SIT (under),40.0
+Javonte Green,6.5,0.5229,0.4814,-0.0414,SIT (under),12.0

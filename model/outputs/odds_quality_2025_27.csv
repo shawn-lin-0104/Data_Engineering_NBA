@@ -1,0 +1,9 @@
+check_id,class,issue,rows_affected,rows_checked,pct,status,action
+K7,critical,Line captured after tip-off (would leak the result),268,518050,0.052,HANDLED,"Quarantined (under the 2% tolerance, so the run continued)"
+R11,recoverable,Exact duplicate quotes,93,518050,0.018,HANDLED,"One copy kept, repeats excluded"
+R12,recoverable,"Same book, player, line and side quoted at two prices",321,518050,0.062,HANDLED,"Lower-priced copy kept, other excluded"
+R31,recoverable,One-sided props (only Over or only Under posted),321,138040,0.233,HANDLED,Kept and flagged; no-vig probability left empty
+R30,recoverable,Book posted several lines for one player (alternate lines),29828,138040,21.608,HANDLED,Main line kept (odds closest to even)
+R32,recoverable,Market not updated in the 6 hours before the snapshot,0,138040,0.0,PASS,Kept and flagged
+R33,recoverable,Implied overround outside 1.00-1.20,0,138040,0.0,PASS,Kept and flagged
+R2,recoverable,Games with no player props at the snapshot,6,1480,0.405,HANDLED,Game kept with 0 lines
