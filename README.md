@@ -2,6 +2,43 @@
 
 Team project: data engineering pipeline for NBA fantasy basketball analysis.
 
+## Combined database
+
+The combined database integrates three sources:
+
+- Kaggle NBA statistics and box scores
+- Official NBA injury reports
+- The Odds API player prop data
+
+Database integration: Zipu Wang.
+
+### Download
+
+Download `nba_combined_v1.backup` from:
+
+[Combined Database v1.0](https://github.com/shawn-lin-0104/Data_Engineering_NBA/releases/tag/data-v1.0)
+
+The backup contains the raw, clean, integration, and serving
+layers of the combined database.
+
+Additional serving features and backtest results developed
+separately by teammates are not included in this backup.
+
+### Restore with pgAdmin
+
+1. Use pg_restore 18 or newer.
+2. Create a new empty PostgreSQL database.
+3. Right-click the database and select Restore.
+4. Choose Custom or tar format.
+5. Select nba_combined_v1.backup.
+6. Under "Do not save", enable Owner and Privileges.
+7. Run Restore and check the process log for errors.
+
+After restoring, refresh the database in pgAdmin to view
+the schemas, tables, and views.
+
+Database credentials and API keys are supplied separately.
+
 ## Injury report pipeline (Milestone 2)
 
 The NBA injury report pipeline lives in [`injury_reports/`](injury_reports/). It downloads and preserves NBA PDF reports, extracts and cleans injury rows, checks data quality, and can load results into PostgreSQL. Source PDFs and generated CSVs are under [`data/`](data/).
