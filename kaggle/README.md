@@ -28,6 +28,9 @@ Our report uses a fixed snapshot of these 7 files (downloaded 2026-11-23), publi
 Because the Kaggle dataset is updated nightly, a fresh download contains newer games and gives different row counts.
 To reproduce the report's numbers, use the snapshot release.
 
+Snapshot release: [kaggle-snapshot-2026-11-23](https://github.com/shawn-lin-0104/Data_Engineering_NBA/releases/tag/kaggle-snapshot-2026-11-23)
+(download `kaggle_nba_2026-11-23.zip`, 160 MB, and unzip it into one folder).
+
 ## Using the course AWS RDS + pgAdmin setup (recommended)
 1. pgAdmin -> DE PostgreSQL (AWS) -> right-click **Databases** -> Create -> Database -> name `nba` -> Save.
 2. In Terminal on your laptop (replace the endpoint with yours, from RDS -> de-postgres -> Connectivity & security):
