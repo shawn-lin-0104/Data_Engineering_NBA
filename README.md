@@ -44,7 +44,7 @@ The Odds API ─► MongoDB ─► dataset/odds_api ─────┤
 1. Restore `nba_combined_v1.backup` from the [`data-v1.0` release](https://github.com/shawn-lin-0104/Data_Engineering_NBA/releases/tag/data-v1.0) ([how](#combined-database)). It already contains the `raw`, `clean`, `integration` and `serving` layers.
 2. Verify it: run `integration/10_demo_queries.sql` in pgAdmin.
 3. Add the analysis features: `\i serving/serving_features.sql` in pgAdmin's PSQL Tool ([details](serving/README.md)).
-4. Run the analysis folders: Q1, Q2 and Q3 (see [Analysis](#analysis)).
+4. Run the analysis folders: Q1, Q2 and Q3 (see [Analysis](#analysis)). Q1 needs only the Kaggle snapshot, not the database.
 
 **Full rebuild from the sources:** only needed to reproduce the pipeline itself. Use a separate, empty database.
 
@@ -144,7 +144,20 @@ The integration scripts and verification queries are in [`integration/`](integra
 
 ## Q1: opponent defense, pace and rest
 
-[`analysis/q1_matchup_rest/`](analysis/q1_matchup_rest/): to be added. Uses `serving.player_game_features` (`fpts_vs_season_avg`, opponent defensive rating and pace, rest days, back-to-back).
+The Q1 analysis lives in [`analysis/q1_matchup_rest/`](analysis/q1_matchup_rest/). It measures how a player's fantasy points (ESPN points scoring) change with the opponent's defensive rating and pace, and with rest days including back-to-backs, compared with that player's own prior average. Opponent and rest features use only games before the current one, and a player fixed-effects model gives adjusted associations (observational, not causal). DNP rates by rest are reported separately, so availability is not confused with on-court production.
+
+Unlike Q2 and Q3, Q1 reads the Kaggle snapshot CSVs directly (`PlayerStatistics.csv`, `TeamStatisticsExtended.csv`) and needs no database. Scope: regular season, 2025-26 and 2026-27 through Nov 20, 2026.
+
+Run from the repository root, after extracting `kaggle_nba_2026-11-23.zip` from the [`kaggle-snapshot-2026-11-23` release](https://github.com/shawn-lin-0104/Data_Engineering_NBA/releases/tag/kaggle-snapshot-2026-11-23):
+
+```bash
+pip install -r analysis/q1_matchup_rest/requirements.txt
+python3 analysis/q1_matchup_rest/analyze_q1.py --data-dir /path/to/extracted/snapshot
+python3 analysis/q1_matchup_rest/make_q1_figure.py
+python3 analysis/q1_matchup_rest/write_report.py
+```
+
+Results (summary CSVs, adjusted associations and the evidence figure `q1_evidence.png`) are in [`outputs/`](analysis/q1_matchup_rest/outputs/), and the written answer is `Q1_matchup_pace_rest.docx`. See [`analysis/q1_matchup_rest/README.md`](analysis/q1_matchup_rest/README.md) for the method and each output.
 
 ## Q2: points line accuracy
 
